@@ -1,0 +1,461 @@
+{
+  "slug": "uzbekistan-fergana",
+  "country": "uz",
+  "region_labels": {
+    "fa": "فرغانه، ریشتان، مارگیلان",
+    "en": "Fergana, Rishtan, Margilan",
+    "ru": "Фергана, Риштан, Маргилан",
+    "es": "Fergana, Rishtan, Margilan",
+    "uz": "Fargʻona, Rishton, Margʻilon",
+    "tr": "Fergana, Riştan, Margilan"
+  },
+  "author_id": "mehran",
+  "part": 3,
+  "previous_slug": "uzbekistan-samarkand",
+  "first_slug": "uzbekistan-panjakent-bukhara",
+  "status": "handoff-only, not deployed",
+  "cover": "blossoms.webp",
+  "social_cover": "cover-og.jpg",
+  "languages": {
+    "fa": {
+      "title": "از تاشکند تا فرغانه؛ سفرنامهٔ ازبکستان، بخش سوم",
+      "summary": "یک هفته در درهٔ فرغانه: از کلاس دانشگاه و سفرهٔ افطار تا سفال ریشتان و ابریشم مارگیلان؛ و دوستی‌ای که سفرم را عوض کرد.",
+      "author": "مهران",
+      "country": "ازبکستان",
+      "markdown": "content/fa.md",
+      "preview": "preview/fa/index.html",
+      "canonical": "https://caravanways.ir/fa/p/uzbekistan-fergana/"
+    },
+    "en": {
+      "title": "From Tashkent to Fergana (Uzbekistan Travelogue, Part Three)",
+      "summary": "A week in the Fergana Valley, from university classrooms and an iftar table to the pottery workshops of Rishtan and the silk looms of Margilan.",
+      "author": "Mehran",
+      "country": "Uzbekistan",
+      "markdown": "content/en.md",
+      "preview": "preview/en/index.html",
+      "canonical": "https://caravanways.ir/en/p/uzbekistan-fergana/"
+    },
+    "ru": {
+      "title": "От Ташкента до Ферганы: путевые заметки по Узбекистану (часть третья)",
+      "summary": "Неделя в Ферганской долине: университетские занятия, ифтар в Риштане, гончарная мастерская и шёлк Маргилана. А главное, дружба с Дилнозой и Гульсорой, благодаря которой я увидел Фергану глазами тех, кто там живёт.",
+      "author": "Мехран",
+      "country": "Узбекистан",
+      "markdown": "content/ru.md",
+      "preview": "preview/ru/index.html",
+      "canonical": "https://caravanways.ir/ru/p/uzbekistan-fergana/"
+    },
+    "es": {
+      "title": "De Taskent a Fergana: relato de viaje por Uzbekistán (tercera parte)",
+      "summary": "Cambié un vuelo a Turquía por una semana en el valle de Fergana. Con Dilnoza y Golsora entré en aulas universitarias, compartí una cena de Ramadán en Rishtan y descubrí de cerca cómo se hace la seda de Margilan.",
+      "author": "Mehran",
+      "country": "Uzbekistán",
+      "markdown": "content/es.md",
+      "preview": "preview/es/index.html",
+      "canonical": "https://caravanways.ir/es/p/uzbekistan-fergana/"
+    },
+    "uz": {
+      "title": "Toshkentdan Fargʻonagacha: Oʻzbekiston safarnomasi, uchinchi qism",
+      "summary": "Fargʻona vodiysida oʻtgan bir hafta: universitet darslari va iftor dasturxonidan Rishton kulolchiligi va Margʻilon ipakchiligigacha.",
+      "author": "Mehran",
+      "country": "Oʻzbekiston",
+      "markdown": "content/uz.md",
+      "preview": "preview/uz/index.html",
+      "canonical": "https://caravanways.ir/uz/p/uzbekistan-fergana/"
+    },
+    "tr": {
+      "title": "Taşkent’ten Fergana’ya (Özbekistan Gezi Yazısı, Üçüncü Bölüm)",
+      "summary": "Fergana Vadisi’nde bir hafta: üniversite sınıfları, bir iftar sofrası, Riştan’ın çömlek atölyeleri ve Margilan’da kozadan kumaşa uzanan ipek yolculuğu.",
+      "author": "Mehran",
+      "country": "Özbekistan",
+      "markdown": "content/tr.md",
+      "preview": "preview/tr/index.html",
+      "canonical": "https://caravanways.ir/tr/p/uzbekistan-fergana/"
+    }
+  },
+  "media": [
+    {
+      "id": "blossoms",
+      "file": "media/blossoms.webp",
+      "sha256": "aad2570df7a8c94d055880b5bce4663850d3e48a932dc657c075627873e665bd",
+      "bytes": 507776,
+      "width": 978,
+      "height": 1536,
+      "type": "image/webp",
+      "caption": {
+        "fa": "شکوفه‌های بهاری فرغانه",
+        "en": "Spring blossoms in Fergana",
+        "ru": "Весеннее цветение в Фергане",
+        "es": "Flores de primavera en Fergana",
+        "uz": "Fargʻonadagi bahor gullari",
+        "tr": "Fergana’da bahar çiçekleri"
+      },
+      "alt": {
+        "fa": "شکوفه‌های بهاری فرغانه",
+        "en": "Spring blossoms in Fergana",
+        "ru": "Весеннее цветение в Фергане",
+        "es": "Flores de primavera en Fergana",
+        "uz": "Fargʻonadagi bahor gullari",
+        "tr": "Fergana’da bahar çiçekleri"
+      }
+    },
+    {
+      "id": "flag",
+      "file": "media/flag.webp",
+      "sha256": "1817c01a51c24647f85685616491b8810fa171244f096dc31aa6ac8f2f0bbca7",
+      "bytes": 10232,
+      "width": 350,
+      "height": 175,
+      "type": "image/webp",
+      "caption": {
+        "fa": "پرچم و نشان ملی ازبکستان در کنار هم",
+        "en": "Uzbekistan’s flag and national emblem, shown together",
+        "ru": "Флаг и государственный герб Узбекистана",
+        "es": "La bandera y el escudo nacional de Uzbekistán, juntos en una imagen",
+        "uz": "Oʻzbekiston bayrogʻi va davlat gerbi bir tasvirda",
+        "tr": "Özbekistan bayrağı ve devlet arması aynı görselde"
+      },
+      "alt": {
+        "fa": "پرچم و نشان ملی ازبکستان در کنار هم",
+        "en": "Uzbekistan’s flag and national emblem, shown together",
+        "ru": "Флаг и государственный герб Узбекистана",
+        "es": "La bandera y el escudo nacional de Uzbekistán, juntos en una imagen",
+        "uz": "Oʻzbekiston bayrogʻi va davlat gerbi bir tasvirda",
+        "tr": "Özbekistan bayrağı ve devlet arması aynı görselde"
+      }
+    },
+    {
+      "id": "cotton-display",
+      "file": "media/cotton-display.webp",
+      "sha256": "d16e061164d414375b92d64997acb25b261ceef14b59c6abaa9dd43861c9182a",
+      "bytes": 243926,
+      "width": 1152,
+      "height": 880,
+      "type": "image/webp",
+      "caption": {
+        "fa": "ماکت مزرعهٔ پنبه در موزهٔ فرغانه",
+        "en": "A model of a cotton field at the Fergana museum",
+        "ru": "Макет хлопкового поля в ферганском музее",
+        "es": "Maqueta de un campo de algodón en el museo de Fergana",
+        "uz": "Fargʻona muzeyidagi paxta dalasi maketi",
+        "tr": "Fergana müzesinde bir pamuk tarlası maketi"
+      },
+      "alt": {
+        "fa": "ماکت مزرعهٔ پنبه در موزهٔ فرغانه",
+        "en": "A model of a cotton field at the Fergana museum",
+        "ru": "Макет хлопкового поля в ферганском музее",
+        "es": "Maqueta de un campo de algodón en el museo de Fergana",
+        "uz": "Fargʻona muzeyidagi paxta dalasi maketi",
+        "tr": "Fergana müzesinde bir pamuk tarlası maketi"
+      }
+    },
+    {
+      "id": "museum-display",
+      "file": "media/museum-display.webp",
+      "sha256": "cdf282d2370af2bf327a672bce39b6fdd24dbe485d1157d89b6397a98795db5c",
+      "bytes": 260012,
+      "width": 1152,
+      "height": 1536,
+      "type": "image/webp",
+      "caption": {
+        "fa": "ویترین نفت و زغال‌سنگ درهٔ فرغانه",
+        "en": "An exhibit on oil and coal in the Fergana Valley",
+        "ru": "Экспозиция о нефти и каменном угле Ферганской долины",
+        "es": "Exposición sobre el petróleo y el carbón del valle de Fergana",
+        "uz": "Fargʻona vodiysidagi neft va koʻmirga oid koʻrgazma",
+        "tr": "Fergana Vadisi’nin petrol ve kömür sergisi"
+      },
+      "alt": {
+        "fa": "ویترین نفت و زغال‌سنگ درهٔ فرغانه",
+        "en": "An exhibit on oil and coal in the Fergana Valley",
+        "ru": "Экспозиция о нефти и каменном угле Ферганской долины",
+        "es": "Exposición sobre el petróleo y el carbón del valle de Fergana",
+        "uz": "Fargʻona vodiysidagi neft va koʻmirga oid koʻrgazma",
+        "tr": "Fergana Vadisi’nin petrol ve kömür sergisi"
+      }
+    },
+    {
+      "id": "ramadan",
+      "file": "media/ramadan.webp",
+      "sha256": "bb32db07f412496db911ebbd0d155befcfe043494cc90c58a6dd69656fa677ba",
+      "bytes": 146656,
+      "width": 994,
+      "height": 1318,
+      "type": "image/webp",
+      "caption": {
+        "fa": "«رمضان مبارک» در ورودی فروشگاه",
+        "en": "A ‘Ramadan Mubarak’ banner at a shop entrance",
+        "ru": "Надпись «Рамадан мубарак» у входа в магазин",
+        "es": "Un cartel de «Ramadán Mubarak» a la entrada de una tienda",
+        "uz": "Doʻkon kirishidagi «Ramazon muborak» yozuvi",
+        "tr": "Bir dükkânın girişinde «Ramazan mübarek» yazısı"
+      },
+      "alt": {
+        "fa": "«رمضان مبارک» در ورودی فروشگاه",
+        "en": "A ‘Ramadan Mubarak’ banner at a shop entrance",
+        "ru": "Надпись «Рамадан мубарак» у входа в магазин",
+        "es": "Un cartel de «Ramadán Mubarak» a la entrada de una tienda",
+        "uz": "Doʻkon kirishidagi «Ramazon muborak» yozuvi",
+        "tr": "Bir dükkânın girişinde «Ramazan mübarek» yazısı"
+      }
+    },
+    {
+      "id": "bread",
+      "file": "media/bread.webp",
+      "sha256": "e6d3cae8adce7bc6590b0e64080d8bb79d35b1c633a04949df98879ce1ac8fa4",
+      "bytes": 408452,
+      "width": 1152,
+      "height": 1536,
+      "type": "image/webp",
+      "caption": {
+        "fa": "نان‌های نقش‌دار ازبکی؛ دلم برای سنگک تنگ شده بود",
+        "en": "Patterned Uzbek bread, the kind that made me miss sangak",
+        "ru": "Узорные узбекские лепёшки, из-за которых я вспомнил сангак",
+        "es": "Panes uzbekos decorados que me hicieron echar de menos el sangak",
+        "uz": "Sangakni yodimga solgan naqshli oʻzbek nonlari",
+        "tr": "Bana sangakı özleten desenli Özbek ekmekleri"
+      },
+      "alt": {
+        "fa": "نان‌های نقش‌دار ازبکی؛ دلم برای سنگک تنگ شده بود",
+        "en": "Patterned Uzbek bread, the kind that made me miss sangak",
+        "ru": "Узорные узбекские лепёшки, из-за которых я вспомнил сангак",
+        "es": "Panes uzbekos decorados que me hicieron echar de menos el sangak",
+        "uz": "Sangakni yodimga solgan naqshli oʻzbek nonlari",
+        "tr": "Bana sangakı özleten desenli Özbek ekmekleri"
+      }
+    },
+    {
+      "id": "notebooks",
+      "file": "media/notebooks.webp",
+      "sha256": "fb20343854a829963042ff84d61bede993e09350468ea4605c5e6e7bc0a3fe8d",
+      "bytes": 39206,
+      "width": 1125,
+      "height": 660,
+      "type": "image/webp",
+      "caption": {
+        "fa": "ابن‌سینا، امیر تیمور و خوارزمی روی جلد دفترها",
+        "en": "Avicenna, Timur and al-Khwarizmi on students’ notebooks",
+        "ru": "Ибн Сина, Амир Тимур и аль-Хорезми на обложках тетрадей",
+        "es": "Avicena, Amir Timur y Al-Juarismi en las portadas de los cuadernos",
+        "uz": "Daftar muqovalaridagi Ibn Sino, Amir Temur va al-Xorazmiy",
+        "tr": "Defter kapaklarında İbn Sina, Emir Timur ve Hârizmî"
+      },
+      "alt": {
+        "fa": "ابن‌سینا، امیر تیمور و خوارزمی روی جلد دفترها",
+        "en": "Avicenna, Timur and al-Khwarizmi on students’ notebooks",
+        "ru": "Ибн Сина, Амир Тимур и аль-Хорезми на обложках тетрадей",
+        "es": "Avicena, Amir Timur y Al-Juarismi en las portadas de los cuadernos",
+        "uz": "Daftar muqovalaridagi Ibn Sino, Amir Temur va al-Xorazmiy",
+        "tr": "Defter kapaklarında İbn Sina, Emir Timur ve Hârizmî"
+      }
+    },
+    {
+      "id": "university",
+      "file": "media/university.webp",
+      "sha256": "6bb386600621a0070ee1dfc239d701fccf7af2233092a035920684c99da183f0",
+      "bytes": 120768,
+      "width": 1448,
+      "height": 1086,
+      "type": "image/webp",
+      "caption": {
+        "fa": "عکس یادگاری دانشگاه با گل‌سارا و یکی از استادها",
+        "en": "A university photo with Gulsora and one of the lecturers",
+        "ru": "Фото в университете с Гульсорой и одним из преподавателей",
+        "es": "Foto en la universidad con Golsora y un profesor",
+        "uz": "Universitetda Gulsara va oʻqituvchilardan biri bilan esdalik surati",
+        "tr": "Üniversitede Gulsora ve bir hocayla hatıra fotoğrafı"
+      },
+      "alt": {
+        "fa": "عکس یادگاری دانشگاه با گل‌سارا و یکی از استادها",
+        "en": "A university photo with Gulsora and one of the lecturers",
+        "ru": "Фото в университете с Гульсорой и одним из преподавателей",
+        "es": "Foto en la universidad con Golsora y un profesor",
+        "uz": "Universitetda Gulsara va oʻqituvchilardan biri bilan esdalik surati",
+        "tr": "Üniversitede Gulsora ve bir hocayla hatıra fotoğrafı"
+      }
+    },
+    {
+      "id": "silk-clothes",
+      "file": "media/silk-clothes.webp",
+      "sha256": "9294a6677653169b7b9a7f2149141c3b96d2e4f66af6b87761b988b746c3f4e2",
+      "bytes": 144988,
+      "width": 1280,
+      "height": 853,
+      "type": "image/webp",
+      "caption": {
+        "fa": "لباس‌های سنتی با نقش و رنگ‌های گوناگون",
+        "en": "Traditional clothes in a variety of colours and patterns",
+        "ru": "Традиционные наряды с разными узорами",
+        "es": "Prendas tradicionales de distintos colores y motivos",
+        "uz": "Turfa rang va naqshdagi milliy liboslar",
+        "tr": "Farklı renk ve desenlerde geleneksel giysiler"
+      },
+      "alt": {
+        "fa": "لباس‌های سنتی با نقش و رنگ‌های گوناگون",
+        "en": "Traditional clothes in a variety of colours and patterns",
+        "ru": "Традиционные наряды с разными узорами",
+        "es": "Prendas tradicionales de distintos colores y motivos",
+        "uz": "Turfa rang va naqshdagi milliy liboslar",
+        "tr": "Farklı renk ve desenlerde geleneksel giysiler"
+      }
+    },
+    {
+      "id": "pottery",
+      "file": "media/pottery.webp",
+      "sha256": "f41b2ba0220db8736b8e2aa43d3c27ca124ca5bcbc8e0ddbc629d7fe28d208eb",
+      "bytes": 229986,
+      "width": 1536,
+      "height": 1152,
+      "type": "image/webp",
+      "caption": {
+        "fa": "نقش مدرسهٔ الغ‌بیگ سمرقند روی بشقابی در کارگاه ریشتان",
+        "en": "Samarkand’s Ulugh Beg Madrasa on a plate in a Rishtan workshop",
+        "ru": "Медресе Улугбека в Самарканде на тарелке из риштанской мастерской",
+        "es": "La madrasa de Ulugh Beg de Samarcanda pintada en un plato de un taller de Rishtan",
+        "uz": "Rishton ustaxonasidagi, Samarqandning Ulugʻbek madrasasi tasvirlangan lagan",
+        "tr": "Riştan’da bir atölyede tabağa işlenen Semerkant’taki Uluğ Bey Medresesi"
+      },
+      "alt": {
+        "fa": "نقش مدرسهٔ الغ‌بیگ سمرقند روی بشقابی در کارگاه ریشتان",
+        "en": "Samarkand’s Ulugh Beg Madrasa on a plate in a Rishtan workshop",
+        "ru": "Медресе Улугбека в Самарканде на тарелке из риштанской мастерской",
+        "es": "La madrasa de Ulugh Beg de Samarcanda pintada en un plato de un taller de Rishtan",
+        "uz": "Rishton ustaxonasidagi, Samarqandning Ulugʻbek madrasasi tasvirlangan lagan",
+        "tr": "Riştan’da bir atölyede tabağa işlenen Semerkant’taki Uluğ Bey Medresesi"
+      }
+    },
+    {
+      "id": "courtyard",
+      "file": "media/courtyard.webp",
+      "sha256": "5521adebf25df473b7dae4ad3acfb2a7f73c9ed74a899fadc87583cc3fa97535",
+      "bytes": 159756,
+      "width": 1152,
+      "height": 1536,
+      "type": "image/webp",
+      "caption": {
+        "fa": "حیاط یکی از بناهایی که در گشت منطقه دیدم",
+        "en": "A courtyard I saw while exploring the area",
+        "ru": "Внутренний двор одного из зданий, которые я увидел в поездке",
+        "es": "El patio de uno de los edificios que vi durante el recorrido",
+        "uz": "Sayrda koʻrgan binolardan birining hovlisi",
+        "tr": "Gezerken gördüğüm yapılardan birinin avlusu"
+      },
+      "alt": {
+        "fa": "حیاط یکی از بناهایی که در گشت منطقه دیدم",
+        "en": "A courtyard I saw while exploring the area",
+        "ru": "Внутренний двор одного из зданий, которые я увидел в поездке",
+        "es": "El patio de uno de los edificios que vi durante el recorrido",
+        "uz": "Sayrda koʻrgan binolardan birining hovlisi",
+        "tr": "Gezerken gördüğüm yapılardan birinin avlusu"
+      }
+    },
+    {
+      "id": "airport",
+      "file": "media/airport.mp4",
+      "sha256": "be90b0ad5a0f43dc1aee20c21860975c9d07278aa78e852d52b20c574d0a2403",
+      "bytes": 797070,
+      "width": 480,
+      "height": 920,
+      "type": "video/mp4",
+      "caption": {
+        "fa": "تحویل بار در فرودگاه فرغانه",
+        "en": "Baggage claim at Fergana Airport",
+        "ru": "Выдача багажа в аэропорту Ферганы",
+        "es": "Entrega de equipaje en el aeropuerto de Fergana",
+        "uz": "Fargʻona aeroportida yuk topshirish",
+        "tr": "Fergana Havalimanı’nda bagaj teslimi"
+      }
+    },
+    {
+      "id": "patterned-art",
+      "file": "media/patterned-art.mp4",
+      "sha256": "baeb2485ba514c9e2339fb202a1c210b616c84dd55398e06b1e65077ce297c18",
+      "bytes": 832481,
+      "width": 480,
+      "height": 920,
+      "type": "video/mp4",
+      "caption": {
+        "fa": "نمای نزدیک از یک اثر نقش‌دار در سفر",
+        "en": "A close look at a patterned artwork",
+        "ru": "Орнамент крупным планом",
+        "es": "Una obra decorada, de cerca",
+        "uz": "Naqshli bir asarning yaqindan koʻrinishi",
+        "tr": "Desenli bir esere yakından bakış"
+      }
+    }
+  ],
+  "placements": [
+    {
+      "section": 0,
+      "after_paragraph": 2,
+      "media": [
+        "airport"
+      ]
+    },
+    {
+      "section": 1,
+      "after_paragraph": 1,
+      "media": [
+        "flag"
+      ]
+    },
+    {
+      "section": 1,
+      "after_paragraph": 2,
+      "media": [
+        "cotton-display",
+        "museum-display"
+      ]
+    },
+    {
+      "section": 2,
+      "after_paragraph": 1,
+      "media": [
+        "ramadan"
+      ]
+    },
+    {
+      "section": 2,
+      "after_paragraph": 2,
+      "media": [
+        "bread"
+      ]
+    },
+    {
+      "section": 3,
+      "after_paragraph": 2,
+      "media": [
+        "notebooks"
+      ]
+    },
+    {
+      "section": 3,
+      "after_paragraph": 3,
+      "media": [
+        "university"
+      ]
+    },
+    {
+      "section": 4,
+      "after_paragraph": 1,
+      "media": [
+        "silk-clothes",
+        "patterned-art"
+      ]
+    },
+    {
+      "section": 5,
+      "after_paragraph": 1,
+      "media": [
+        "pottery"
+      ]
+    },
+    {
+      "section": 6,
+      "after_paragraph": 1,
+      "media": [
+        "courtyard"
+      ]
+    }
+  ],
+  "social_cover_sha256": "3faa3ef302ab5a5702955358240fba5df815016daa18be50806f592cb6dd1798"
+}
