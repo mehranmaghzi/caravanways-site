@@ -6,12 +6,21 @@
     <atom:link rel="self" type="application/rss+xml" href="https://caravanways.ir/feed-fa.xml"/>
     <description>سفرنامه‌ها، کشور به کشور</description>
     <language>fa</language>
-    <lastBuildDate>Tue, 03 Nov 2026 08:50:05 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 07:21:31 GMT</lastBuildDate>
     <image>
       <url>https://caravanways.ir/assets/og.png</url>
       <title>راه‌های کاروان</title>
       <link>https://caravanways.ir/fa/</link>
     </image>
+    <item>
+      <title>از تاشکند تا فرغانه؛ سفرنامهٔ ازبکستان، بخش سوم</title>
+      <link>https://caravanways.ir/fa/p/uzbekistan-fergana/</link>
+      <guid isPermaLink="true">https://caravanways.ir/fa/p/uzbekistan-fergana/</guid>
+      <pubDate>Sat, 12 Dec 2026 07:20:46 GMT</pubDate>
+      <dc:creator>مهران</dc:creator>
+      <description>یک هفته در درهٔ فرغانه: از کلاس دانشگاه و سفرهٔ افطار تا سفال ریشتان و ابریشم مارگیلان؛ و دوستی‌ای که سفرم را عوض کرد.</description>
+      <enclosure url="https://caravanways.ir/media/aad2570df7a8c94d0558-og.jpg" type="image/jpeg" length="0"/>
+    </item>
     <item>
       <title>سمرقند؛ شهری که مسیر سفرم را عوض کرد (سفرنامهٔ ازبکستان، بخش دوم)</title>
       <link>https://caravanways.ir/fa/p/uzbekistan-samarkand/</link>
@@ -56,6 +65,15 @@
       <dc:creator>مهران</dc:creator>
       <description>بک‌پکری که قرار بود از لبنان و سوریه به ایران برگردد، سر از قرقیزستان درآورد: کتاب‌خوان‌های هواپیما، مهمان‌نوازی مردم بیشکک، یورت‌های عشایری، صخره‌های سرخ جتی‌اوغوز و دریاچه‌ای که یخ نمی‌زند.</description>
       <enclosure url="https://caravanways.ir/media/7d5368a2a470e31a23fa-og.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>کردستان عراق؛ سفری میان خاطرات جنگ، دوستی و مهمان‌نوازی</title>
+      <link>https://caravanways.ir/fa/p/iraqi-kurdistan-2024/</link>
+      <guid isPermaLink="true">https://caravanways.ir/fa/p/iraqi-kurdistan-2024/</guid>
+      <pubDate>Sat, 12 Dec 2026 07:20:30 GMT</pubDate>
+      <dc:creator>مهران</dc:creator>
+      <description>از دیدار دوباره با یک دوست فرانسوی تا دره‌های رواندوز، شب‌های آکره، زیارتگاه لالش و خاطرات جنگ در سلیمانیه.</description>
+      <enclosure url="https://caravanways.ir/media/bce5ab3f55bfc41aca8f-og.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>سفر من به قلب ازبکستان: بخارا و سمرقند</title>

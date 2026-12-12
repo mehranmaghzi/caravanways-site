@@ -6,12 +6,21 @@
     <atom:link rel="self" type="application/rss+xml" href="https://caravanways.ir/feed-tr.xml"/>
     <description>Ülke ülke gezi hikâyeleri</description>
     <language>tr</language>
-    <lastBuildDate>Tue, 03 Nov 2026 08:50:06 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 07:21:33 GMT</lastBuildDate>
     <image>
       <url>https://caravanways.ir/assets/og.png</url>
       <title>Caravanways</title>
       <link>https://caravanways.ir/tr/</link>
     </image>
+    <item>
+      <title>Taşkent’ten Fergana’ya (Özbekistan Gezi Yazısı, Üçüncü Bölüm)</title>
+      <link>https://caravanways.ir/tr/p/uzbekistan-fergana/</link>
+      <guid isPermaLink="true">https://caravanways.ir/tr/p/uzbekistan-fergana/</guid>
+      <pubDate>Sat, 12 Dec 2026 07:20:46 GMT</pubDate>
+      <dc:creator>Mehran</dc:creator>
+      <description>Fergana Vadisi’nde bir hafta: üniversite sınıfları, bir iftar sofrası, Riştan’ın çömlek atölyeleri ve Margilan’da kozadan kumaşa uzanan ipek yolculuğu.</description>
+      <enclosure url="https://caravanways.ir/media/aad2570df7a8c94d0558-og.jpg" type="image/jpeg" length="0"/>
+    </item>
     <item>
       <title>Rotamı Değiştiren Şehir Semerkant (Özbekistan Gezi Yazısı, İkinci Bölüm)</title>
       <link>https://caravanways.ir/tr/p/uzbekistan-samarkand/</link>
@@ -56,6 +65,15 @@
       <dc:creator>Mehran</dc:creator>
       <description>Lübnan ve Suriye üzerinden İran&apos;a dönecek olan bir sırt çantalı gezgin, kendini Kırgızistan&apos;da buldu: uçakta kitap okuyan yolcular, Bişkek&apos;in misafirperverliği, göçebe yurtları, Jeti-Oguz&apos;un kızıl kayaları ve hiç donmayan bir göl.</description>
       <enclosure url="https://caravanways.ir/media/7d5368a2a470e31a23fa-og.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Irak Kürdistanı: Savaşın Anıları, Dostluk ve Misafirperverlik Arasında Bir Yolculuk</title>
+      <link>https://caravanways.ir/tr/p/iraqi-kurdistan-2024/</link>
+      <guid isPermaLink="true">https://caravanways.ir/tr/p/iraqi-kurdistan-2024/</guid>
+      <pubDate>Sat, 12 Dec 2026 07:20:30 GMT</pubDate>
+      <dc:creator>Mehran</dc:creator>
+      <description>Fransız bir dostla yeniden buluşmaktan Revanduz vadilerine, Akre gecelerine, Laleş mabedine ve Süleymaniye’de savaşın hatıralarına.</description>
+      <enclosure url="https://caravanways.ir/media/bce5ab3f55bfc41aca8f-og.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Özbekistan&apos;ın Kalbine Yolculuğum: Buhara ve Semerkant</title>

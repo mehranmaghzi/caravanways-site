@@ -6,12 +6,21 @@
     <atom:link rel="self" type="application/rss+xml" href="https://caravanways.ir/feed-en.xml"/>
     <description>Travel stories, country by country</description>
     <language>en</language>
-    <lastBuildDate>Tue, 03 Nov 2026 08:50:05 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 07:21:32 GMT</lastBuildDate>
     <image>
       <url>https://caravanways.ir/assets/og.png</url>
       <title>Caravanways</title>
       <link>https://caravanways.ir/en/</link>
     </image>
+    <item>
+      <title>From Tashkent to Fergana (Uzbekistan Travelogue, Part Three)</title>
+      <link>https://caravanways.ir/en/p/uzbekistan-fergana/</link>
+      <guid isPermaLink="true">https://caravanways.ir/en/p/uzbekistan-fergana/</guid>
+      <pubDate>Sat, 12 Dec 2026 07:20:46 GMT</pubDate>
+      <dc:creator>Mehran</dc:creator>
+      <description>A week in the Fergana Valley, from university classrooms and an iftar table to the pottery workshops of Rishtan and the silk looms of Margilan.</description>
+      <enclosure url="https://caravanways.ir/media/aad2570df7a8c94d0558-og.jpg" type="image/jpeg" length="0"/>
+    </item>
     <item>
       <title>Samarkand, the City That Changed My Route (Uzbekistan Travelogue, Part Two)</title>
       <link>https://caravanways.ir/en/p/uzbekistan-samarkand/</link>
@@ -56,6 +65,15 @@
       <dc:creator>Mehran</dc:creator>
       <description>A backpacker on his way home to Iran through Lebanon and Syria ended up in Kyrgyzstan instead: book-reading passengers, Bishkek&apos;s hospitality, nomad yurts, the red rocks of Jeti-Oguz and a lake that never freezes.</description>
       <enclosure url="https://caravanways.ir/media/7d5368a2a470e31a23fa-og.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Iraqi Kurdistan: A Journey Through Memories of War, Friendship and Hospitality</title>
+      <link>https://caravanways.ir/en/p/iraqi-kurdistan-2024/</link>
+      <guid isPermaLink="true">https://caravanways.ir/en/p/iraqi-kurdistan-2024/</guid>
+      <pubDate>Sat, 12 Dec 2026 07:20:30 GMT</pubDate>
+      <dc:creator>Mehran</dc:creator>
+      <description>From a reunion with a French friend to the gorges of Rawanduz, the nights of Akre, the sanctuary of Lalish and memories of war in Sulaymaniyah.</description>
+      <enclosure url="https://caravanways.ir/media/bce5ab3f55bfc41aca8f-og.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>My Journey Through the Heart of Uzbekistan: Bukhara and Samarkand</title>

@@ -6,12 +6,21 @@
     <atom:link rel="self" type="application/rss+xml" href="https://caravanways.ir/feed-uz.xml"/>
     <description>Sayohat hikoyalari, davlat-badavlat</description>
     <language>uz</language>
-    <lastBuildDate>Tue, 03 Nov 2026 08:50:06 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 07:21:32 GMT</lastBuildDate>
     <image>
       <url>https://caravanways.ir/assets/og.png</url>
       <title>Caravanways</title>
       <link>https://caravanways.ir/uz/</link>
     </image>
+    <item>
+      <title>Toshkentdan Fargʻonagacha: Oʻzbekiston safarnomasi, uchinchi qism</title>
+      <link>https://caravanways.ir/uz/p/uzbekistan-fergana/</link>
+      <guid isPermaLink="true">https://caravanways.ir/uz/p/uzbekistan-fergana/</guid>
+      <pubDate>Sat, 12 Dec 2026 07:20:46 GMT</pubDate>
+      <dc:creator>Mehran</dc:creator>
+      <description>Fargʻona vodiysida oʻtgan bir hafta: universitet darslari va iftor dasturxonidan Rishton kulolchiligi va Margʻilon ipakchiligigacha.</description>
+      <enclosure url="https://caravanways.ir/media/aad2570df7a8c94d0558-og.jpg" type="image/jpeg" length="0"/>
+    </item>
     <item>
       <title>Yo‘nalishimni o‘zgartirgan shahar — Samarqand (O‘zbekiston sayohatnomasi, ikkinchi qism)</title>
       <link>https://caravanways.ir/uz/p/uzbekistan-samarkand/</link>
@@ -56,6 +65,15 @@
       <dc:creator>Mehran</dc:creator>
       <description>Livan va Suriya orqali Eronga qaytmoqchi bo‘lgan bekpeker o‘zini Qirg‘izistonda topdi: samolyotda kitob o‘qiyotgan yo‘lovchilar, Bishkek mehmondo‘stligi, ko‘chmanchilar o‘tovlari, Jeti-O‘g‘izning qizil qoyalari va hech qachon muzlamaydigan ko‘l.</description>
       <enclosure url="https://caravanways.ir/media/7d5368a2a470e31a23fa-og.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Iroq Kurdistoni: urush xotiralari, doʻstlik va mehmondoʻstlik orasidagi sayohat</title>
+      <link>https://caravanways.ir/uz/p/iraqi-kurdistan-2024/</link>
+      <guid isPermaLink="true">https://caravanways.ir/uz/p/iraqi-kurdistan-2024/</guid>
+      <pubDate>Sat, 12 Dec 2026 07:20:30 GMT</pubDate>
+      <dc:creator>Mehran</dc:creator>
+      <description>Fransuz doʻstim bilan qayta uchrashuvdan Ravanduz daralari, Akre tunlari, Lalish ziyoratgohi va Sulaymoniyadagi urush xotiralarigacha.</description>
+      <enclosure url="https://caravanways.ir/media/bce5ab3f55bfc41aca8f-og.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>O‘zbekistonning qalbiga sayohatim: Buxoro va Samarqand</title>
