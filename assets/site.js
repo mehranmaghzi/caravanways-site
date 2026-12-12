@@ -56,7 +56,7 @@
       status.textContent = hits.length ? cfg.results.replace('{n}', hits.length.toLocaleString(cfg.lang === 'fa' ? 'fa-IR' : cfg.lang)) : cfg.none;
       out.innerHTML = hits.map(function (r) {
         var img = r.i
-          ? '<img class="card-img" src="/media/' + r.i + '-sm.webp" alt="" loading="lazy">'
+          ? '<img class="card-img" src="/caravanways-site/media/' + r.i + '-sm.webp" alt="" loading="lazy">'
           : '<span class="card-img noimg"></span>';
         return '<article class="card"><a class="card-link" href="' + r.u + '">' + img +
           '<span class="card-body"><span class="meta">' + esc(r.c) + (r.r ? ' · ' + esc(r.r) : '') + '</span>' +
