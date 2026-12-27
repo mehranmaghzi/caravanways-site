@@ -1,17 +1,350 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
   <channel>
-    <title>Caravanways</title>
+    <title>Caravan Ways</title>
     <link>https://caravanways.ir/tr/</link>
     <atom:link rel="self" type="application/rss+xml" href="https://caravanways.ir/feed-tr.xml"/>
     <description>Ülke ülke gezi hikâyeleri</description>
     <language>tr</language>
-    <lastBuildDate>Sat, 12 Dec 2026 07:32:12 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 11:31:38 GMT</lastBuildDate>
     <image>
-      <url>https://caravanways.ir/assets/og.png</url>
-      <title>Caravanways</title>
+      <url>https://caravanways.ir/assets/og.png?v=03d14cfccd</url>
+      <title>Caravan Ways</title>
       <link>https://caravanways.ir/tr/</link>
     </image>
+    <item>
+      <title>Sonbaharda İsfahan: beryuni ve Çaharbağ&apos;da yürüyüş</title>
+      <link>https://caravanways.ir/tr/p/iran-isfahan-autumn-2023/</link>
+      <guid isPermaLink="true">https://caravanways.ir/tr/p/iran-isfahan-autumn-2023/</guid>
+      <pubDate>Sun, 27 Dec 2026 11:31:37 GMT</pubDate>
+      <dc:creator>Mehran</dc:creator>
+      <description>Kasım 2023, İsfahan</description>
+      <enclosure url="https://caravanways.ir/media/e51a9c85622ccbff9035-og.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Rişehr&apos;de gün batımından Caşak tuz dağına ve Kangan kanyonlarına</title>
+      <link>https://caravanways.ir/tr/p/iran-bushehr-rishehr-jashak-kangan/</link>
+      <guid isPermaLink="true">https://caravanways.ir/tr/p/iran-bushehr-rishehr-jashak-kangan/</guid>
+      <pubDate>Sun, 27 Dec 2026 11:31:28 GMT</pubDate>
+      <dc:creator>Mehran</dc:creator>
+      <description>Buşehr anıları: Rişehr sahili ve eski mahalleden Caşak tuz dağına ve Kangan kanyonlarına.</description>
+      <enclosure url="https://caravanways.ir/media/34659058913d62516198-og.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Arfadeh: turuncu ormandan karlı zirveye</title>
+      <link>https://caravanways.ir/tr/p/iran-arfadeh-autumn-summit/</link>
+      <guid isPermaLink="true">https://caravanways.ir/tr/p/iran-arfadeh-autumn-summit/</guid>
+      <pubDate>Sun, 27 Dec 2026 11:31:18 GMT</pubDate>
+      <dc:creator>Mehran</dc:creator>
+      <description>2023 sonundaki Arfadeh yürüyüşü ve daha sonraki sonbahar ziyaretinden anılar: turuncu orman, yeşil düzlük ve kar.</description>
+      <enclosure url="https://caravanways.ir/media/70e60c3e25c8648c4123-og.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Kiş: Yunan Gemisi yanındaki gün batımından küçük bir dünya turuna</title>
+      <link>https://caravanways.ir/tr/p/iran-kish-greek-ship-winter-2024/</link>
+      <guid isPermaLink="true">https://caravanways.ir/tr/p/iran-kish-greek-ship-winter-2024/</guid>
+      <pubDate>Sun, 27 Dec 2026 11:15:16 GMT</pubDate>
+      <dc:creator>Mehran</dc:creator>
+      <description>Kiş anıları: deniz kıyısında gün batımı, kuş bahçesi ve dünyanın çeşitli yerlerini çağrıştıran sergiler.</description>
+      <enclosure url="https://caravanways.ir/media/a14f36c4a37b0da28855-og.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Dez Barajı kıyısındaki çadırdan bir mudhif gecesine</title>
+      <link>https://caravanways.ir/tr/p/iran-khuzestan-dez-shahyun-minoo-2021/</link>
+      <guid isPermaLink="true">https://caravanways.ir/tr/p/iran-khuzestan-dez-shahyun-minoo-2021/</guid>
+      <pubDate>Sun, 27 Dec 2026 11:00:25 GMT</pubDate>
+      <dc:creator>Mehran</dc:creator>
+      <description>Huzistan: Dez Barajı ve Şahyun&apos;dan Abadan ve Minu Adası&apos;na uzanan kış yolculuğum, Şubat 2021.</description>
+      <enclosure url="https://caravanways.ir/media/352891d9240dde5c51c8-og.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>İlk sırt çantam, ilk yolculuğum: Şiraz&apos;dan yolda tanıştığım dostlarıma</title>
+      <link>https://caravanways.ir/tr/p/iran-first-backpacking-shiraz/</link>
+      <guid isPermaLink="true">https://caravanways.ir/tr/p/iran-first-backpacking-shiraz/</guid>
+      <pubDate>Sun, 27 Dec 2026 11:00:18 GMT</pubDate>
+      <dc:creator>Mehran</dc:creator>
+      <description>Sırt çantalı seyahate başlangıcımın anısı, Ocak 2020’de anlatılmıştır</description>
+      <enclosure url="https://caravanways.ir/media/e9e28341636a71d69be7-og.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Yolda bir doğum günü: Yezd’in sokaklarından Meybod’daki Narin Kalesi’ne</title>
+      <link>https://caravanways.ir/tr/p/iran-yazd-meybod-2018/</link>
+      <guid isPermaLink="true">https://caravanways.ir/tr/p/iran-yazd-meybod-2018/</guid>
+      <pubDate>Sun, 27 Dec 2026 09:05:34 GMT</pubDate>
+      <dc:creator>Mehran</dc:creator>
+      <description>Yolda bir doğum günü: Yezd’in sokaklarından Meybod’daki Narin Kalesi’ne</description>
+      <enclosure url="https://caravanways.ir/media/7862ad1bb9564f1e205e-og.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>İlam: dağdaki mağaradan Kaferin Kanyonu&apos;na ve Vali Kalesi&apos;ne</title>
+      <link>https://caravanways.ir/tr/p/iran-ilam-kaferin-vali-castle/</link>
+      <guid isPermaLink="true">https://caravanways.ir/tr/p/iran-ilam-kaferin-vali-castle/</guid>
+      <pubDate>Sun, 27 Dec 2026 09:05:19 GMT</pubDate>
+      <dc:creator>Mehran</dc:creator>
+      <description>2019 baharının başındaki İlam yolculuğumu Haziran 2020’de yeniden hatırladığım anılar ve sonraki gezilerimden hatıralar.</description>
+      <enclosure url="https://caravanways.ir/media/fbb1015a43e720cc4bc2-og.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Paveh&apos;nin ışıklarından Kürdistan&apos;ın Nevruz&apos;una: Hewraman anılarım</title>
+      <link>https://caravanways.ir/tr/p/iran-hawraman-paveh-kurdistan-nowruz/</link>
+      <guid isPermaLink="true">https://caravanways.ir/tr/p/iran-hawraman-paveh-kurdistan-nowruz/</guid>
+      <pubDate>Sun, 27 Dec 2026 09:00:23 GMT</pubDate>
+      <dc:creator>Mehran</dc:creator>
+      <description>Batı İran’a farklı yolculuklardan anılar: Paveh’nin geceleri, Hewraman’ın karlı ve yeşil yolları ve 2019’da Kürdistan’da Nevruz.</description>
+      <enclosure url="https://caravanways.ir/media/3841b6673830a9205d27-og.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Ermenistan: Kısa Bir Yolculuk ve Kalan Bir Hatıra</title>
+      <link>https://caravanways.ir/tr/p/armenia-memories-2017/</link>
+      <guid isPermaLink="true">https://caravanways.ir/tr/p/armenia-memories-2017/</guid>
+      <pubDate>Sun, 27 Dec 2026 08:55:18 GMT</pubDate>
+      <dc:creator>Mehran</dc:creator>
+      <description>2017 Ermenistan albümümden Eylül 2018’de yeniden paylaştığım anılar ve o kasım ayında yazdığım düşünceler.</description>
+      <enclosure url="https://caravanways.ir/media/9eaed02bfe8bb6c961cb-og.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Yağmurlu bir gün: Taht-ı Süleyman’dan Zindan-ı Süleyman’a</title>
+      <link>https://caravanways.ir/tr/p/iran-takht-zendan-soleyman/</link>
+      <guid isPermaLink="true">https://caravanways.ir/tr/p/iran-takht-zendan-soleyman/</guid>
+      <pubDate>Sun, 27 Dec 2026 07:40:15 GMT</pubDate>
+      <dc:creator>Mehran</dc:creator>
+      <description>16 Ağustos 2025 tarihli gezimizin ilk durağı Taht-ı Süleyman’ın turkuaz gölüydü; ardından Zindan-ı Süleyman’a doğru yürüdük.</description>
+      <enclosure url="https://caravanways.ir/media/62192189565d44d860c5-og.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Eşkevarat&apos;ta dört günlük yürüyüş: yüksek çayırlardan ormana ve bulutlara</title>
+      <link>https://caravanways.ir/tr/p/iran-eshkevarat-trek-2020/</link>
+      <guid isPermaLink="true">https://caravanways.ir/tr/p/iran-eshkevarat-trek-2020/</guid>
+      <pubDate>Sun, 27 Dec 2026 07:25:34 GMT</pubDate>
+      <dc:creator>Mehran</dc:creator>
+      <description>2020 yılında Gilan’da dört günlük bir yürüyüş</description>
+      <enclosure url="https://caravanways.ir/media/c71b75f88f8ee32a6695-og.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Kandy treninden Nuwara Eliya&apos;nın çay tarlalarındaki şelaleye</title>
+      <link>https://caravanways.ir/tr/p/srilanka-kandy-nuwara-eliya-2018/</link>
+      <guid isPermaLink="true">https://caravanways.ir/tr/p/srilanka-kandy-nuwara-eliya-2018/</guid>
+      <pubDate>Sun, 27 Dec 2026 07:21:29 GMT</pubDate>
+      <dc:creator>Mehran</dc:creator>
+      <description>Kandy treninden Nuwara Eliya&apos;nın çay tarlalarındaki şelaleye</description>
+      <enclosure url="https://caravanways.ir/media/443ae4e6febec3c3814f-og.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Okyanus kıyısında birkaç gün: Mirissa’dan Negombo’da vedaya</title>
+      <link>https://caravanways.ir/tr/p/sri-lanka-mirissa-negombo/</link>
+      <guid isPermaLink="true">https://caravanways.ir/tr/p/sri-lanka-mirissa-negombo/</guid>
+      <pubDate>Sun, 27 Dec 2026 07:21:09 GMT</pubDate>
+      <dc:creator>Mehran</dc:creator>
+      <description>Sri Lanka yolculuğumun dördüncü bölümü: Mirissa ve Hikkaduwa sahilleri, Bentota’da bisiklet ve Negombo’daki son günler, Aralık 2018.</description>
+      <enclosure url="https://caravanways.ir/media/aab6aa9aba9d8ddcba20-og.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Uçaktan Gün Doğumundan Kolombo Tapınaklarına</title>
+      <link>https://caravanways.ir/tr/p/sri-lanka-colombo-2018/</link>
+      <guid isPermaLink="true">https://caravanways.ir/tr/p/sri-lanka-colombo-2018/</guid>
+      <pubDate>Sun, 27 Dec 2026 07:20:59 GMT</pubDate>
+      <dc:creator>Mehran</dc:creator>
+      <description>2018’de Sri Lanka’daki ilk günüm</description>
+      <enclosure url="https://caravanways.ir/media/c556c8a1051f6e80835f-og.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Âdem Tepesi’nin merdivenlerinden Ella’nın sislerine</title>
+      <link>https://caravanways.ir/tr/p/sri-lanka-adams-peak-ella-2018/</link>
+      <guid isPermaLink="true">https://caravanways.ir/tr/p/sri-lanka-adams-peak-ella-2018/</guid>
+      <pubDate>Sun, 27 Dec 2026 07:20:41 GMT</pubDate>
+      <dc:creator>Mehran</dc:creator>
+      <description>Aralık 2018 Sri Lanka yolculuğumun üçüncü bölümü: Âdem Tepesi’ne gece tırmanışı, bulutların arasında bir sabah ve Ella’da birkaç günlük yürüyüş.</description>
+      <enclosure url="https://caravanways.ir/media/e6438f0306698a8c96f1-og.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Parsian: Âşıklar Geçidi&apos;nden Boochir ve Mokassar Sahili&apos;ne üç seyahat</title>
+      <link>https://caravanways.ir/tr/p/iran-parsian-bandar-mogham-2020-2022/</link>
+      <guid isPermaLink="true">https://caravanways.ir/tr/p/iran-parsian-bandar-mogham-2020-2022/</guid>
+      <pubDate>Sun, 27 Dec 2026 07:20:25 GMT</pubDate>
+      <dc:creator>Mehran</dc:creator>
+      <description>Parsian: Âşıklar Geçidi&apos;nden Boochir ve Mokassar Sahili&apos;ne üç seyahat</description>
+      <enclosure url="https://caravanways.ir/media/59c3162b5adb527ed833-og.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Pokhara: Göl Kenarında Sakin ve Yağmurlu Günler</title>
+      <link>https://caravanways.ir/tr/p/nepal-pokhara-phewa-2019/</link>
+      <guid isPermaLink="true">https://caravanways.ir/tr/p/nepal-pokhara-phewa-2019/</guid>
+      <pubDate>Sun, 27 Dec 2026 07:10:43 GMT</pubDate>
+      <dc:creator>Mehran</dc:creator>
+      <description>Kalabalık Katmandu&apos;dan sonra Pokhara&apos;ya gittim; hastalık yüzünden hostelde iki gün geçirmek zorunda kalsam da şehri gezmekten keyif aldım.</description>
+      <enclosure url="https://caravanways.ir/media/733c8ba24b56d066f7c4-og.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Nepal dağlarında birkaç gün: Pokhara&apos;dan vedaya</title>
+      <link>https://caravanways.ir/tr/p/nepal-annapurna-sarangkot/</link>
+      <guid isPermaLink="true">https://caravanways.ir/tr/p/nepal-annapurna-sarangkot/</guid>
+      <pubDate>Sun, 27 Dec 2026 07:10:29 GMT</pubDate>
+      <dc:creator>Mehran</dc:creator>
+      <description>2019 Nepal yolculuğumun üçüncü bölümü: dağ köylerinde yürüyüş, insanlarının misafirperverliği ve Sarangkot&apos;ta gün doğumu.</description>
+      <enclosure url="https://caravanways.ir/media/e34597e593f5e5d6e0b7-og.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Dört kiloluk sırt çantasıyla Nepal: Bhaktapur&apos;dan Katmandu&apos;ya</title>
+      <link>https://caravanways.ir/tr/p/nepal-bhaktapur-kathmandu-2019/</link>
+      <guid isPermaLink="true">https://caravanways.ir/tr/p/nepal-bhaktapur-kathmandu-2019/</guid>
+      <pubDate>Sun, 27 Dec 2026 07:00:26 GMT</pubDate>
+      <dc:creator>Mehran</dc:creator>
+      <description>2019 Nepal yolculuğumun ilk bölümü: hafif bir sırt çantasıyla varmak, ilk arkadaşlarım ve Katmandu Vadisi&apos;nin şehirlerinde gezmek.</description>
+      <enclosure url="https://caravanways.ir/media/e6c46ed48104003c9448-og.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Lafur’dan Darasale, Çort ve Filband’a: Mazenderan’da birkaç seyahatten anılar</title>
+      <link>https://caravanways.ir/tr/p/iran-mazandaran-lafour-filband/</link>
+      <guid isPermaLink="true">https://caravanways.ir/tr/p/iran-mazandaran-lafour-filband/</guid>
+      <pubDate>Sun, 27 Dec 2026 06:50:26 GMT</pubDate>
+      <dc:creator>Mehran</dc:creator>
+      <description>Mazenderan’da birkaç yolculuktan anılar: Tirkon şelaleleri, Lafur ormanları, Darasale, Çort, Filband ve Baliran.</description>
+      <enclosure url="https://caravanways.ir/media/866f76e49060fb18eba4-og.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Tabas: Morteza Ali Pınarı’ndan Boshruyeh çölü gün batımına ve Kal-e Jenni’ye</title>
+      <link>https://caravanways.ir/tr/p/iran-tabas-boshruyeh-kal-jeni/</link>
+      <guid isPermaLink="true">https://caravanways.ir/tr/p/iran-tabas-boshruyeh-kal-jeni/</guid>
+      <pubDate>Sun, 27 Dec 2026 06:40:40 GMT</pubDate>
+      <dc:creator>Mehran</dc:creator>
+      <description>Ocak 2021’de sıcak ve soğuk sularıyla bir pınarı, tarihî Boshruyeh’yi, çöldeki gün batımını ve Kal-e Jenni kanyonunu gördük.</description>
+      <enclosure url="https://caravanways.ir/media/846cc637a26fe3a14a0f-og.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Gahar Gölü’nü ve Neygah Vadisi’ni özledim</title>
+      <link>https://caravanways.ir/tr/p/iran-gahar-neygah/</link>
+      <guid isPermaLink="true">https://caravanways.ir/tr/p/iran-gahar-neygah/</guid>
+      <pubDate>Sun, 27 Dec 2026 06:40:21 GMT</pubDate>
+      <dc:creator>Mehran</dc:creator>
+      <description>Luristan’daki Gahar Gölü ve Neygah Vadisi’nden anılar: berrak su, yıldızlı gökyüzü ve hâlâ hatırladığım yol arkadaşlarım.</description>
+      <enclosure url="https://caravanways.ir/media/49bb0f652c3b60e7d150-og.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Van’dan Hasankeyf’e: Güneydoğu Türkiye’den anılarım</title>
+      <link>https://caravanways.ir/tr/p/turkey-southeast-van-hasankeyf/</link>
+      <guid isPermaLink="true">https://caravanways.ir/tr/p/turkey-southeast-van-hasankeyf/</guid>
+      <pubDate>Sun, 27 Dec 2026 06:30:44 GMT</pubDate>
+      <dc:creator>Mehran</dc:creator>
+      <description>Diyarbakır’a gece otobüsüyle yolculuk, Mardin ve Midyat’ın taş sokakları, Şanlıurfa ve Hasankeyf, Eylül 2018.</description>
+      <enclosure url="https://caravanways.ir/media/6ab3939edb7e313fc7ea-og.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Urmiye’nin tuz düzlüklerinden Kaleyber’in sisli ormanlarına</title>
+      <link>https://caravanways.ir/tr/p/iran-northwest-urmia-kaleybar/</link>
+      <guid isPermaLink="true">https://caravanways.ir/tr/p/iran-northwest-urmia-kaleybar/</guid>
+      <pubDate>Sun, 27 Dec 2026 06:30:28 GMT</pubDate>
+      <dc:creator>Mehran</dc:creator>
+      <description>2017 ve 2018’de İran’ın kuzeybatısına yaptığım yolculuklardan anılar: Urmiye, Dalampir, Tebriz, Kaleyber ve Culfa.</description>
+      <enclosure url="https://caravanways.ir/media/b0930060bd37ceefac4b-og.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Hürmüz: Görmekten hiç bıkmadığım ada</title>
+      <link>https://caravanways.ir/tr/p/hormuz-island-colours/</link>
+      <guid isPermaLink="true">https://caravanways.ir/tr/p/hormuz-island-colours/</guid>
+      <pubDate>Sat, 26 Dec 2026 22:06:18 GMT</pubDate>
+      <dc:creator>Mehran</dc:creator>
+      <description>2020&apos;den Ocak 2025&apos;e kadar Hürmüz&apos;e yaptığım birkaç seyahat: rengârenk dağlar, Gökkuşağı Mağarası, gün batımları ve deniz kıyısındaki geceler.</description>
+      <enclosure url="https://caravanways.ir/media/c84b6767ae498c329407-og.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Taşkent&apos;te iftardan Hive&apos;de gün batımına: Özbekistan seyahatnamesi, dördüncü bölüm</title>
+      <link>https://caravanways.ir/tr/p/uzbekistan-tashkent-khiva/</link>
+      <guid isPermaLink="true">https://caravanways.ir/tr/p/uzbekistan-tashkent-khiva/</guid>
+      <pubDate>Sat, 26 Dec 2026 21:45:26 GMT</pubDate>
+      <dc:creator>Mehran</dc:creator>
+      <description>Bu kez Taşkent&apos;e vakit ayırmak istiyordum. Sonra gece treniyle Hive&apos;ye gittim; eski şehrin sokaklarında yürürken insan kendini birkaç yüzyıl öncesinde hissediyor.</description>
+      <enclosure url="https://caravanways.ir/media/3692061ad12a0098b5c1-og.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Birkaç gün telefon çekmeyen yerlerde: Son-Köl’den Ala-Arça’ya (Kırgızistan, ikinci bölüm)</title>
+      <link>https://caravanways.ir/tr/p/kyrgyzstan-song-kul-ala-archa/</link>
+      <guid isPermaLink="true">https://caravanways.ir/tr/p/kyrgyzstan-song-kul-ala-archa/</guid>
+      <pubDate>Sat, 26 Dec 2026 21:35:22 GMT</pubDate>
+      <dc:creator>Mehran</dc:creator>
+      <description>Kırgızistan yolculuğumun devamı: üç bin metre yükseklikteki gölün kenarında at binmek, göçebelerin yurtları ve dağlardaki son günlerim.</description>
+      <enclosure url="https://caravanways.ir/media/add8232071ada3ec8013-og.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Windermere&apos;in iskelelerinden Ambleside&apos;ın sokaklarına: Göller diyarında birkaç sakin gün</title>
+      <link>https://caravanways.ir/tr/p/england-lake-district-windermere/</link>
+      <guid isPermaLink="true">https://caravanways.ir/tr/p/england-lake-district-windermere/</guid>
+      <pubDate>Sat, 26 Dec 2026 09:40:44 GMT</pubDate>
+      <dc:creator>Mahdi Maghzi</dc:creator>
+      <description>Manchester&apos;dan arkadaşlarla İngiltere&apos;nin göller diyarına kısa bir yolculuk: gıcırdayan ahşap bir ev, gün batımında bir iskele, ormanın içinde bir şelale ve trenlerin iptal edildiği o gün.</description>
+      <enclosure url="https://caravanways.ir/media/3cffea83240dc110310d-og.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Tahran Kuş Bahçesi: Lavizan’da rengârenk bir sonbahar</title>
+      <link>https://caravanways.ir/tr/p/iran-tehran-bird-garden/</link>
+      <guid isPermaLink="true">https://caravanways.ir/tr/p/iran-tehran-bird-garden/</guid>
+      <pubDate>Fri, 25 Dec 2026 09:13:45 GMT</pubDate>
+      <dc:creator>Mehran</dc:creator>
+      <description>Kati ile Tahran Kuş Bahçesi’nde sonbahar gezisi: tavus kuşları, göletler, ağaçlı yollar ve ziyaret önerileri.</description>
+      <enclosure url="https://caravanways.ir/media/9bf839c6bfb0b53753eb-og.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Rudser ve çevresinde görülecek yerler; Hazar kıyısından Gilan ve Mazenderan&apos;ın sisli ormanlarına</title>
+      <link>https://caravanways.ir/tr/p/iran-rudsar-gilan-mazandaran/</link>
+      <guid isPermaLink="true">https://caravanways.ir/tr/p/iran-rudsar-gilan-mazandaran/</guid>
+      <pubDate>Fri, 25 Dec 2026 09:13:26 GMT</pubDate>
+      <dc:creator>Mehran</dc:creator>
+      <description>Rudser&apos;de birkaç gün kalmak, sahilin keyfini çıkarmak ve her gün İran&apos;ın kuzeyinde farklı bir köşeyi keşfetmek isteyenler için bir gezi yazısı.</description>
+      <enclosure url="https://caravanways.ir/media/66a9e0705baf81a9078a-og.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Keşm, Hürmüz ve Hengam’da dört gün, Çahkuh’tan yunuslara</title>
+      <link>https://caravanways.ir/tr/p/iran-qeshm-hormuz-hengam/</link>
+      <guid isPermaLink="true">https://caravanways.ir/tr/p/iran-qeshm-hormuz-hengam/</guid>
+      <pubDate>Fri, 25 Dec 2026 09:13:06 GMT</pubDate>
+      <dc:creator>Mehran</dc:creator>
+      <description>Basra Körfezi’ndeki İran adalarına yaptığım birkaç geziden derlediğim dört günlük rota ve daha uzun kalacaklara öneriler.</description>
+      <enclosure url="https://caravanways.ir/media/897d41a9bfd3de362201-og.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Esas Köyü, Savadkuh: Mazenderan Ormanlarında Dört Mevsim</title>
+      <link>https://caravanways.ir/tr/p/iran-mazandaran-esas-village/</link>
+      <guid isPermaLink="true">https://caravanways.ir/tr/p/iran-mazandaran-esas-village/</guid>
+      <pubDate>Fri, 25 Dec 2026 09:12:46 GMT</pubDate>
+      <dc:creator>Mehran</dc:creator>
+      <description>Bahar çiçeklerinden eylül sisine, rengârenk sonbahardan karlı kışa: İran’ın kuzeyinde en sevdiğimiz köylerden birine yaptığımız geziler.</description>
+      <enclosure url="https://caravanways.ir/media/67572b9049bd0a0c836a-og.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Elburz eyaletinde dört mevsim; donmuş Hor Şelalesi&apos;nden baharın yemyeşil düzlüklerine ve Taleğan&apos;ın zirvesine</title>
+      <link>https://caravanways.ir/tr/p/iran-alborz-four-seasons/</link>
+      <guid isPermaLink="true">https://caravanways.ir/tr/p/iran-alborz-four-seasons/</guid>
+      <pubDate>Fri, 25 Dec 2026 09:12:20 GMT</pubDate>
+      <dc:creator>Mehran</dc:creator>
+      <description>Elburz eyaletinde dağ yürüyüşü ve doğa gezisi deneyimlerim; yılın her mevsiminde günübirlik ve birkaç günlük geziler için önerilerle birlikte.</description>
+      <enclosure url="https://caravanways.ir/media/ab0009a24047d8f2d57c-og.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Kampta ateş yakmak: kuru havadan yağmura</title>
+      <link>https://caravanways.ir/tr/tips/campfire-safety/</link>
+      <guid isPermaLink="true">https://caravanways.ir/tr/tips/campfire-safety/</guid>
+      <pubDate>Sat, 12 Dec 2026 12:55:09 GMT</pubDate>
+      <dc:creator>Mehran</dc:creator>
+      <description>Kampta ateş yakmak: kuru havadan yağmura</description>
+      <enclosure url="https://caravanways.ir/media/098a77e9d05c1d22a300-og.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Yol kenarından Hindistan’a: otostop ve Hippi Yolu</title>
+      <link>https://caravanways.ir/tr/tips/hitchhiking-hippie-trail/</link>
+      <guid isPermaLink="true">https://caravanways.ir/tr/tips/hitchhiking-hippie-trail/</guid>
+      <pubDate>Sat, 12 Dec 2026 12:55:07 GMT</pubDate>
+      <dc:creator>Mehran</dc:creator>
+      <description>Yol kenarından Hindistan’a: otostop ve Hippi Yolu</description>
+      <enclosure url="https://caravanways.ir/media/b11256aa65cb1da94a31-og.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Sinyal gitmeden haritayı indir</title>
+      <link>https://caravanways.ir/tr/tips/offline-maps-me/</link>
+      <guid isPermaLink="true">https://caravanways.ir/tr/tips/offline-maps-me/</guid>
+      <pubDate>Sat, 12 Dec 2026 12:55:06 GMT</pubDate>
+      <dc:creator>Mehran</dc:creator>
+      <description>Sinyal gitmeden haritayı indir</description>
+      <enclosure url="https://caravanways.ir/media/d5d9f07ebd3c849127d6-og.jpg" type="image/jpeg" length="0"/>
+    </item>
     <item>
       <title>Taşkent’ten Fergana’ya (Özbekistan Gezi Yazısı, Üçüncü Bölüm)</title>
       <link>https://caravanways.ir/tr/p/uzbekistan-fergana/</link>
@@ -19,52 +352,7 @@
       <pubDate>Sat, 12 Dec 2026 07:20:46 GMT</pubDate>
       <dc:creator>Mehran</dc:creator>
       <description>Fergana Vadisi’nde bir hafta: üniversite sınıfları, bir iftar sofrası, Riştan’ın çömlek atölyeleri ve Margilan’da kozadan kumaşa uzanan ipek yolculuğu.</description>
-      <enclosure url="https://caravanways.ir/media/aad2570df7a8c94d0558-og.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Rotamı Değiştiren Şehir Semerkant (Özbekistan Gezi Yazısı, İkinci Bölüm)</title>
-      <link>https://caravanways.ir/tr/p/uzbekistan-samarkand/</link>
-      <guid isPermaLink="true">https://caravanways.ir/tr/p/uzbekistan-samarkand/</guid>
-      <pubDate>Mon, 02 Nov 2026 15:16:37 GMT</pubDate>
-      <dc:creator>Mehran</dc:creator>
-      <description>Registan, Şah-ı Zinde, Bibi Hanım ve Uluğ Bey Rasathanesi; bir de uçuşumu iptal edip Özbekistan&apos;da kalmama yol açan, Fergana Üniversitesi&apos;nden iki öğretim üyesiyle tanışma.</description>
-      <enclosure url="https://caravanways.ir/media/4558db167447103ab699-og.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Pencikent&apos;ten Buhara&apos;ya: Özbekistan Gezi Yazısı (Birinci Bölüm)</title>
-      <link>https://caravanways.ir/tr/p/uzbekistan-panjakent-bukhara/</link>
-      <guid isPermaLink="true">https://caravanways.ir/tr/p/uzbekistan-panjakent-bukhara/</guid>
-      <pubDate>Mon, 02 Nov 2026 11:20:23 GMT</pubDate>
-      <dc:creator>Mehran</dc:creator>
-      <description>Tek sırt çantalı bir gezgin, Tacikistan&apos;ın Pencikent kentinden karayoluyla Özbekistan&apos;a geçiyor: Semerkant&apos;ta kısa bir gece, Samaniler Türbesi, Po-i Kalan meydanı, Buhara&apos;nın çinili medreseleri ve Rudeki ile bu toprakların Farsça yazan şairlerinin izleri.</description>
-      <enclosure url="https://caravanways.ir/media/c25420db056b024f72c6-og.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Tacikistan: İran&apos;ın Eski Evinde Nevruz</title>
-      <link>https://caravanways.ir/tr/p/tajikistan-dushanbe-panjakent-nowruz/</link>
-      <guid isPermaLink="true">https://caravanways.ir/tr/p/tajikistan-dushanbe-panjakent-nowruz/</guid>
-      <pubDate>Sun, 01 Nov 2026 14:46:38 GMT</pubDate>
-      <dc:creator>Mehran</dc:creator>
-      <description>2024 Nevruz&apos;u Tacikistan&apos;da, sırt çantası ve özel taksiyle: Fars şiiriyle dolu Duşanbe, karlı İskenderkul Gölü, Panjakent&apos;te belediye başkanının davetiyle sümelek ve Nevruz şenliği, ve ilk kez İranlı olmaktan gurur duymamı sağlayan yolculuk.</description>
-      <enclosure url="https://caravanways.ir/media/e22720831c2a4523ffd6-og.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>İran, Tahran: İran Ulusal Botanik Bahçesi</title>
-      <link>https://caravanways.ir/tr/p/iran-tehran-botanical-garden/</link>
-      <guid isPermaLink="true">https://caravanways.ir/tr/p/iran-tehran-botanical-garden/</guid>
-      <pubDate>Sat, 31 Oct 2026 07:55:12 GMT</pubDate>
-      <dc:creator>Mehran</dc:creator>
-      <description>Tahran–Kerec otobanının hemen yanındaki İran&apos;ın en büyük botanik bahçesinde bir sonbahar sabahı: bakır renkli selviler, dişbudakların sarı tünelleri, göl kenarındaki dikenli ağaçlar ve gitmeden önce bilmeniz gereken her şey.</description>
-      <enclosure url="https://caravanways.ir/media/30c852b7ce846ea9a80a-og.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Hiç Planlanmamış Bir Yolculuk: Bişkek&apos;ten Isık Göl&apos;e</title>
-      <link>https://caravanways.ir/tr/p/kyrgyzstan-bishkek-issyk-kul/</link>
-      <guid isPermaLink="true">https://caravanways.ir/tr/p/kyrgyzstan-bishkek-issyk-kul/</guid>
-      <pubDate>Fri, 30 Oct 2026 17:05:46 GMT</pubDate>
-      <dc:creator>Mehran</dc:creator>
-      <description>Lübnan ve Suriye üzerinden İran&apos;a dönecek olan bir sırt çantalı gezgin, kendini Kırgızistan&apos;da buldu: uçakta kitap okuyan yolcular, Bişkek&apos;in misafirperverliği, göçebe yurtları, Jeti-Oguz&apos;un kızıl kayaları ve hiç donmayan bir göl.</description>
-      <enclosure url="https://caravanways.ir/media/7d5368a2a470e31a23fa-og.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://caravanways.ir/media/ab9d93685c11cc6ccdc5-og.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Irak Kürdistanı: Savaşın Anıları, Dostluk ve Misafirperverlik Arasında Bir Yolculuk</title>
@@ -73,7 +361,25 @@
       <pubDate>Sat, 12 Dec 2026 07:20:30 GMT</pubDate>
       <dc:creator>Mehran</dc:creator>
       <description>Fransız bir dostla yeniden buluşmaktan Revanduz vadilerine, Akre gecelerine, Laleş mabedine ve Süleymaniye’de savaşın hatıralarına.</description>
-      <enclosure url="https://caravanways.ir/media/bce5ab3f55bfc41aca8f-og.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://caravanways.ir/media/1d211c9a7919d9e1ed0c-og.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Rotamı Değiştiren Şehir Semerkant (Özbekistan Gezi Yazısı, İkinci Bölüm)</title>
+      <link>https://caravanways.ir/tr/p/uzbekistan-samarkand/</link>
+      <guid isPermaLink="true">https://caravanways.ir/tr/p/uzbekistan-samarkand/</guid>
+      <pubDate>Mon, 02 Nov 2026 15:16:37 GMT</pubDate>
+      <dc:creator>Mehran</dc:creator>
+      <description>Registan, Şah-ı Zinde, Bibi Hanım ve Uluğ Bey Rasathanesi; bir de uçuşumu iptal edip Özbekistan&apos;da kalmama yol açan, Fergana Üniversitesi&apos;nden iki öğretim üyesiyle tanışma.</description>
+      <enclosure url="https://caravanways.ir/media/45b906d383d357187a54-og.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Pencikent&apos;ten Buhara&apos;ya: Özbekistan Gezi Yazısı (Birinci Bölüm)</title>
+      <link>https://caravanways.ir/tr/p/uzbekistan-panjakent-bukhara/</link>
+      <guid isPermaLink="true">https://caravanways.ir/tr/p/uzbekistan-panjakent-bukhara/</guid>
+      <pubDate>Mon, 02 Nov 2026 11:20:23 GMT</pubDate>
+      <dc:creator>Mehran</dc:creator>
+      <description>Tek sırt çantalı bir gezgin, Tacikistan&apos;ın Pencikent kentinden karayoluyla Özbekistan&apos;a geçiyor: Semerkant&apos;ta kısa bir gece, Samaniler Türbesi, Po-i Kalan meydanı, Buhara&apos;nın çinili medreseleri ve Rudeki ile bu toprakların Farsça yazan şairlerinin izleri.</description>
+      <enclosure url="https://caravanways.ir/media/9daaa3175799bfdf133d-og.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Özbekistan&apos;ın Kalbine Yolculuğum: Buhara ve Semerkant</title>
@@ -82,7 +388,34 @@
       <pubDate>Mon, 02 Nov 2026 08:41:10 GMT</pubDate>
       <dc:creator>Dilnoza</dc:creator>
       <description>Dilnoza&apos;nın Ramazan ayında Buhara ve Semerkant&apos;a yaptığı bahar yolculuğu: Buhara&apos;nın eski sokakları, Hz. Danyal&apos;ın 18 metrelik kabri, Şah-ı Zinde ve Registan&apos;ın turkuaz çinileri, yolda sade bir iftar ve Özbekistan ile İran arasında yeni bir dostluk.</description>
-      <enclosure url="https://caravanways.ir/media/e89f15d1a51ae892bee0-og.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://caravanways.ir/media/4e4f5c23edc06bfbb3ee-og.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Tacikistan: İran&apos;ın Eski Evinde Nevruz</title>
+      <link>https://caravanways.ir/tr/p/tajikistan-dushanbe-panjakent-nowruz/</link>
+      <guid isPermaLink="true">https://caravanways.ir/tr/p/tajikistan-dushanbe-panjakent-nowruz/</guid>
+      <pubDate>Sun, 01 Nov 2026 14:46:38 GMT</pubDate>
+      <dc:creator>Mehran</dc:creator>
+      <description>2024 Nevruz&apos;u Tacikistan&apos;da, sırt çantası ve özel taksiyle: Fars şiiriyle dolu Duşanbe, karlı İskenderkul Gölü, Panjakent&apos;te belediye başkanının davetiyle sümelek ve Nevruz şenliği, ve ilk kez İranlı olmaktan gurur duymamı sağlayan yolculuk.</description>
+      <enclosure url="https://caravanways.ir/media/14b5d55c3ac03a117edf-og.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>İran, Tahran: İran Ulusal Botanik Bahçesi</title>
+      <link>https://caravanways.ir/tr/p/iran-tehran-botanical-garden/</link>
+      <guid isPermaLink="true">https://caravanways.ir/tr/p/iran-tehran-botanical-garden/</guid>
+      <pubDate>Sat, 31 Oct 2026 07:55:12 GMT</pubDate>
+      <dc:creator>Mehran</dc:creator>
+      <description>Tahran–Kerec otobanının hemen yanındaki İran&apos;ın en büyük botanik bahçesinde bir sonbahar sabahı: bakır renkli selviler, dişbudakların sarı tünelleri, göl kenarındaki dikenli ağaçlar ve gitmeden önce bilmeniz gereken her şey.</description>
+      <enclosure url="https://caravanways.ir/media/1530dfcaed5ae7cd3ebc-og.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Hiç Planlanmamış Bir Yolculuk: Bişkek&apos;ten Isık Göl&apos;e</title>
+      <link>https://caravanways.ir/tr/p/kyrgyzstan-bishkek-issyk-kul/</link>
+      <guid isPermaLink="true">https://caravanways.ir/tr/p/kyrgyzstan-bishkek-issyk-kul/</guid>
+      <pubDate>Fri, 30 Oct 2026 17:05:46 GMT</pubDate>
+      <dc:creator>Mehran</dc:creator>
+      <description>Lübnan ve Suriye üzerinden İran&apos;a dönecek olan bir sırt çantalı gezgin, kendini Kırgızistan&apos;da buldu: uçakta kitap okuyan yolcular, Bişkek&apos;in misafirperverliği, göçebe yurtları, Jeti-Oguz&apos;un kızıl kayaları ve hiç donmayan bir göl.</description>
+      <enclosure url="https://caravanways.ir/media/3cd8cacef04929282600-og.jpg" type="image/jpeg" length="0"/>
     </item>
   </channel>
 </rss>

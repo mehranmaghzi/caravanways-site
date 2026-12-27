@@ -1,17 +1,332 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
   <channel>
-    <title>راه‌های کاروان</title>
+    <title>کاروان ویز</title>
     <link>https://caravanways.ir/fa/</link>
     <atom:link rel="self" type="application/rss+xml" href="https://caravanways.ir/feed-fa.xml"/>
     <description>سفرنامه‌ها، کشور به کشور</description>
     <language>fa</language>
-    <lastBuildDate>Sat, 12 Dec 2026 07:32:11 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 11:31:24 GMT</lastBuildDate>
     <image>
-      <url>https://caravanways.ir/assets/og.png</url>
-      <title>راه‌های کاروان</title>
+      <url>https://caravanways.ir/assets/og.png?v=03d14cfccd</url>
+      <title>کاروان ویز</title>
       <link>https://caravanways.ir/fa/</link>
     </image>
+    <item>
+      <title>ارفع‌ده؛ از جنگل نارنجی تا قله برفی</title>
+      <link>https://caravanways.ir/fa/p/iran-arfadeh-autumn-summit/</link>
+      <guid isPermaLink="true">https://caravanways.ir/fa/p/iran-arfadeh-autumn-summit/</guid>
+      <pubDate>Sun, 27 Dec 2026 11:31:18 GMT</pubDate>
+      <dc:creator>مهران</dc:creator>
+      <description>خاطرهٔ صعود آذر ۱۴۰۲ و بازگشت‌های بعدی به ارفع‌ده در سوادکوه؛ از رنگ نارنجی جنگل تا برف قله.</description>
+      <enclosure url="https://caravanways.ir/media/70e60c3e25c8648c4123-og.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>کیش؛ از غروب کنار کشتی یونانی تا سفر کوچک دور دنیا</title>
+      <link>https://caravanways.ir/fa/p/iran-kish-greek-ship-winter-2024/</link>
+      <guid isPermaLink="true">https://caravanways.ir/fa/p/iran-kish-greek-ship-winter-2024/</guid>
+      <pubDate>Sun, 27 Dec 2026 11:15:16 GMT</pubDate>
+      <dc:creator>مهران</dc:creator>
+      <description>چند خاطره از کیش؛ غروب ساحل، باغ پرندگان و نمایش‌هایی که حال‌وهوای چند کشور دنیا را داشتند.</description>
+      <enclosure url="https://caravanways.ir/media/a14f36c4a37b0da28855-og.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>از چادر کنار سد دز تا یک شب در مضیف</title>
+      <link>https://caravanways.ir/fa/p/iran-khuzestan-dez-shahyun-minoo-2021/</link>
+      <guid isPermaLink="true">https://caravanways.ir/fa/p/iran-khuzestan-dez-shahyun-minoo-2021/</guid>
+      <pubDate>Sun, 27 Dec 2026 11:00:25 GMT</pubDate>
+      <dc:creator>مهران</dc:creator>
+      <description>خوزستان؛ سفر زمستانی من از دریاچه سد دز و شهیون تا آبادان و جزیره مینو، بهمن ۱۳۹۹.</description>
+      <enclosure url="https://caravanways.ir/media/352891d9240dde5c51c8-og.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>اولین کوله‌ام، اولین سفرم؛ از شیراز تا دوستانی که در راه پیدا کردم</title>
+      <link>https://caravanways.ir/fa/p/iran-first-backpacking-shiraz/</link>
+      <guid isPermaLink="true">https://caravanways.ir/fa/p/iran-first-backpacking-shiraz/</guid>
+      <pubDate>Sun, 27 Dec 2026 11:00:18 GMT</pubDate>
+      <dc:creator>مهران</dc:creator>
+      <description>خاطره‌ای از آغاز کوله‌گردی، بازگو شده در دی ۱۳۹۸</description>
+      <enclosure url="https://caravanways.ir/media/e9e28341636a71d69be7-og.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>تولدی در سفر؛ از کوچه‌پس‌کوچه‌های یزد تا نارین‌قلعه میبد</title>
+      <link>https://caravanways.ir/fa/p/iran-yazd-meybod-2018/</link>
+      <guid isPermaLink="true">https://caravanways.ir/fa/p/iran-yazd-meybod-2018/</guid>
+      <pubDate>Sun, 27 Dec 2026 09:05:34 GMT</pubDate>
+      <dc:creator>مهران</dc:creator>
+      <description>تولدی در سفر؛ از کوچه‌پس‌کوچه‌های یزد تا نارین‌قلعه میبد</description>
+      <enclosure url="https://caravanways.ir/media/7862ad1bb9564f1e205e-og.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>ایلام؛ از غار و تنگه کافرین تا حیاط قلعه والی</title>
+      <link>https://caravanways.ir/fa/p/iran-ilam-kaferin-vali-castle/</link>
+      <guid isPermaLink="true">https://caravanways.ir/fa/p/iran-ilam-kaferin-vali-castle/</guid>
+      <pubDate>Sun, 27 Dec 2026 09:05:19 GMT</pubDate>
+      <dc:creator>مهران</dc:creator>
+      <description>خاطره‌های سفر ایلام در آغاز بهار ۱۳۹۸، که در خرداد ۱۳۹۹ مرورشان کردم، و یادهای سفرهای بعدی.</description>
+      <enclosure url="https://caravanways.ir/media/fbb1015a43e720cc4bc2-og.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>از چراغ‌های پاوه تا نوروز کردستان؛ یادداشت‌های من از اورامانات</title>
+      <link>https://caravanways.ir/fa/p/iran-hawraman-paveh-kurdistan-nowruz/</link>
+      <guid isPermaLink="true">https://caravanways.ir/fa/p/iran-hawraman-paveh-kurdistan-nowruz/</guid>
+      <pubDate>Sun, 27 Dec 2026 09:00:23 GMT</pubDate>
+      <dc:creator>مهران</dc:creator>
+      <description>خاطره‌هایی از سفرهای مختلف به غرب ایران؛ شب‌های پاوه، جاده‌های برفی و سبز اورامانات و نوروز ۱۳۹۸ در کردستان.</description>
+      <enclosure url="https://caravanways.ir/media/3841b6673830a9205d27-og.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>ارمنستان؛ سفر کوتاه و خاطره‌ای که ماند</title>
+      <link>https://caravanways.ir/fa/p/armenia-memories-2017/</link>
+      <guid isPermaLink="true">https://caravanways.ir/fa/p/armenia-memories-2017/</guid>
+      <pubDate>Sun, 27 Dec 2026 08:55:18 GMT</pubDate>
+      <dc:creator>مهران</dc:creator>
+      <description>خاطره‌های سفر ارمنستان از آلبوم ۱۳۹۶؛ عکس‌هایی که در شهریور ۱۳۹۷ مرور کردم و یادداشتی که همان سال در آذر نوشتم.</description>
+      <enclosure url="https://caravanways.ir/media/9eaed02bfe8bb6c961cb-og.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>یک روز بارانی، از تخت سلیمان تا زندان سلیمان</title>
+      <link>https://caravanways.ir/fa/p/iran-takht-zendan-soleyman/</link>
+      <guid isPermaLink="true">https://caravanways.ir/fa/p/iran-takht-zendan-soleyman/</guid>
+      <pubDate>Sun, 27 Dec 2026 07:40:15 GMT</pubDate>
+      <dc:creator>مهران</dc:creator>
+      <description>اولین توقف ما در سفر ۲۵ مرداد ۱۴۰۴، دریاچهٔ فیروزه‌ای تخت سلیمان و مسیر پیاده‌روی به زندان سلیمان بود.</description>
+      <enclosure url="https://caravanways.ir/media/62192189565d44d860c5-og.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>چهار روز پیمایش اشکورات؛ از دشت‌های بلند تا جنگل و ابر</title>
+      <link>https://caravanways.ir/fa/p/iran-eshkevarat-trek-2020/</link>
+      <guid isPermaLink="true">https://caravanways.ir/fa/p/iran-eshkevarat-trek-2020/</guid>
+      <pubDate>Sun, 27 Dec 2026 07:25:34 GMT</pubDate>
+      <dc:creator>مهران</dc:creator>
+      <description>خاطره یک پیمایش چهارروزه در گیلان، اوایل خرداد ۱۳۹۹</description>
+      <enclosure url="https://caravanways.ir/media/c71b75f88f8ee32a6695-og.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>از قطار کندی تا آبشاری میان مزارع چای نووارا الیا</title>
+      <link>https://caravanways.ir/fa/p/srilanka-kandy-nuwara-eliya-2018/</link>
+      <guid isPermaLink="true">https://caravanways.ir/fa/p/srilanka-kandy-nuwara-eliya-2018/</guid>
+      <pubDate>Sun, 27 Dec 2026 07:21:29 GMT</pubDate>
+      <dc:creator>مهران</dc:creator>
+      <description>از قطار کندی تا آبشاری میان مزارع چای نووارا الیا</description>
+      <enclosure url="https://caravanways.ir/media/443ae4e6febec3c3814f-og.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>چند روز کنار اقیانوس؛ از میریسا تا خداحافظی در نگومبو</title>
+      <link>https://caravanways.ir/fa/p/sri-lanka-mirissa-negombo/</link>
+      <guid isPermaLink="true">https://caravanways.ir/fa/p/sri-lanka-mirissa-negombo/</guid>
+      <pubDate>Sun, 27 Dec 2026 07:21:09 GMT</pubDate>
+      <dc:creator>مهران</dc:creator>
+      <description>قسمت چهارم سفر سریلانکا؛ خاطره‌های ساحل میریسا و هیکادوا، دوچرخه‌سواری در بنتوتا و آخرین روزها در نگومبو، دسامبر ۲۰۱۸.</description>
+      <enclosure url="https://caravanways.ir/media/aab6aa9aba9d8ddcba20-og.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>طلوع از پنجره هواپیما تا معبدهای کلمبو</title>
+      <link>https://caravanways.ir/fa/p/sri-lanka-colombo-2018/</link>
+      <guid isPermaLink="true">https://caravanways.ir/fa/p/sri-lanka-colombo-2018/</guid>
+      <pubDate>Sun, 27 Dec 2026 07:20:59 GMT</pubDate>
+      <dc:creator>مهران</dc:creator>
+      <description>اولین روز سفرم به سریلانکا در سال ۲۰۱۸</description>
+      <enclosure url="https://caravanways.ir/media/c556c8a1051f6e80835f-og.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>از پله‌های قله آدم تا مهِ اِلّا</title>
+      <link>https://caravanways.ir/fa/p/sri-lanka-adams-peak-ella-2018/</link>
+      <guid isPermaLink="true">https://caravanways.ir/fa/p/sri-lanka-adams-peak-ella-2018/</guid>
+      <pubDate>Sun, 27 Dec 2026 07:20:41 GMT</pubDate>
+      <dc:creator>مهران</dc:creator>
+      <description>بخش سوم سفر سریلانکا در دسامبر ۲۰۱۸؛ صعود شبانه به قله آدم، منظرهٔ ابرها در صبح و چند روز کوه‌پیمایی در اِلّا.</description>
+      <enclosure url="https://caravanways.ir/media/e6438f0306698a8c96f1-og.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>پارسیان؛ خاطرات سه سفر از گردنهٔ عشاق تا بوچیر و ساحل مکسر</title>
+      <link>https://caravanways.ir/fa/p/iran-parsian-bandar-mogham-2020-2022/</link>
+      <guid isPermaLink="true">https://caravanways.ir/fa/p/iran-parsian-bandar-mogham-2020-2022/</guid>
+      <pubDate>Sun, 27 Dec 2026 07:20:25 GMT</pubDate>
+      <dc:creator>مهران</dc:creator>
+      <description>پارسیان؛ خاطرات سه سفر از گردنهٔ عشاق تا بوچیر و ساحل مکسر</description>
+      <enclosure url="https://caravanways.ir/media/59c3162b5adb527ed833-og.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>پوخارا؛ روزهای آرام و بارانی کنار دریاچه</title>
+      <link>https://caravanways.ir/fa/p/nepal-pokhara-phewa-2019/</link>
+      <guid isPermaLink="true">https://caravanways.ir/fa/p/nepal-pokhara-phewa-2019/</guid>
+      <pubDate>Sun, 27 Dec 2026 07:10:43 GMT</pubDate>
+      <dc:creator>مهران</dc:creator>
+      <description>بعد از شلوغی کاتماندو، راهی پوخارا شدم؛ شهری که هم طعم سفر را به من چشاند و هم دو روز من را زمین‌گیر کرد.</description>
+      <enclosure url="https://caravanways.ir/media/733c8ba24b56d066f7c4-og.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>چند روز در دل کوه‌های نپال؛ از پوخارا تا خداحافظی</title>
+      <link>https://caravanways.ir/fa/p/nepal-annapurna-sarangkot/</link>
+      <guid isPermaLink="true">https://caravanways.ir/fa/p/nepal-annapurna-sarangkot/</guid>
+      <pubDate>Sun, 27 Dec 2026 07:10:29 GMT</pubDate>
+      <dc:creator>مهران</dc:creator>
+      <description>قسمت سوم سفر نپال، ۲۰۱۹؛ پیاده‌روی در مسیر روستاهای کوهستانی، مهمان‌نوازی مردم و طلوع آفتاب در سارنگکوت.</description>
+      <enclosure url="https://caravanways.ir/media/e34597e593f5e5d6e0b7-og.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>نپال با یک کولهٔ چهار کیلویی؛ از بهاکتاپور تا کاتماندو</title>
+      <link>https://caravanways.ir/fa/p/nepal-bhaktapur-kathmandu-2019/</link>
+      <guid isPermaLink="true">https://caravanways.ir/fa/p/nepal-bhaktapur-kathmandu-2019/</guid>
+      <pubDate>Sun, 27 Dec 2026 07:00:26 GMT</pubDate>
+      <dc:creator>مهران</dc:creator>
+      <description>قسمت اول سفر نپال در سال ۲۰۱۹؛ ورود با یک کوله‌پشتی سبک، اولین دوستانم و گشت‌وگذار در شهرهای درهٔ کاتماندو.</description>
+      <enclosure url="https://caravanways.ir/media/e6c46ed48104003c9448-og.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>از لفور تا دراسله، چورت و فیلبند؛ خاطره‌های چند سفر مازندران</title>
+      <link>https://caravanways.ir/fa/p/iran-mazandaran-lafour-filband/</link>
+      <guid isPermaLink="true">https://caravanways.ir/fa/p/iran-mazandaran-lafour-filband/</guid>
+      <pubDate>Sun, 27 Dec 2026 06:50:26 GMT</pubDate>
+      <dc:creator>مهران</dc:creator>
+      <description>مروری بر چند سفر در مازندران؛ از آبشارهای تیرکن و جنگل‌های لفور تا ییلاق دراسله، چورت، فیلبند و بالیران.</description>
+      <enclosure url="https://caravanways.ir/media/866f76e49060fb18eba4-og.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>طبس؛ از چشمهٔ مرتضی علی تا غروب کویر بشرویه و کال جنی</title>
+      <link>https://caravanways.ir/fa/p/iran-tabas-boshruyeh-kal-jeni/</link>
+      <guid isPermaLink="true">https://caravanways.ir/fa/p/iran-tabas-boshruyeh-kal-jeni/</guid>
+      <pubDate>Sun, 27 Dec 2026 06:40:40 GMT</pubDate>
+      <dc:creator>مهران</dc:creator>
+      <description>در سفر دی‌ماه ۱۳۹۹ از آب گرم و سرد یک چشمه گذشتیم، در بافت تاریخی بشرویه گشتیم و غروب کویر و کال جنی را دیدیم.</description>
+      <enclosure url="https://caravanways.ir/media/846cc637a26fe3a14a0f-og.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>دلم برای دریاچه گهر و دره نی‌گاه تنگ شده</title>
+      <link>https://caravanways.ir/fa/p/iran-gahar-neygah/</link>
+      <guid isPermaLink="true">https://caravanways.ir/fa/p/iran-gahar-neygah/</guid>
+      <pubDate>Sun, 27 Dec 2026 06:40:21 GMT</pubDate>
+      <dc:creator>مهران</dc:creator>
+      <description>مروری بر خاطره‌های دریاچه گهر و دره نی‌گاه در لرستان، آبی زلال، آسمان پرستاره و همسفرهایی که هنوز به یادشان هستم.</description>
+      <enclosure url="https://caravanways.ir/media/49bb0f652c3b60e7d150-og.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>از وان تا حسن‌کیف؛ خاطراتم از جنوب شرقی ترکیه</title>
+      <link>https://caravanways.ir/fa/p/turkey-southeast-van-hasankeyf/</link>
+      <guid isPermaLink="true">https://caravanways.ir/fa/p/turkey-southeast-van-hasankeyf/</guid>
+      <pubDate>Sun, 27 Dec 2026 06:30:44 GMT</pubDate>
+      <dc:creator>مهران</dc:creator>
+      <description>با اتوبوس شبانه به دیاربکر رفتم، در کوچه‌های سنگی ماردین و میدیات گشتم و سفرم را در شانلی‌اورفا و حسن‌کیف ادامه دادم؛ سپتامبر ۲۰۱۸.</description>
+      <enclosure url="https://caravanways.ir/media/6ab3939edb7e313fc7ea-og.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>از نمک‌زار ارومیه تا جنگل مه‌گرفتهٔ کلیبر</title>
+      <link>https://caravanways.ir/fa/p/iran-northwest-urmia-kaleybar/</link>
+      <guid isPermaLink="true">https://caravanways.ir/fa/p/iran-northwest-urmia-kaleybar/</guid>
+      <pubDate>Sun, 27 Dec 2026 06:30:28 GMT</pubDate>
+      <dc:creator>مهران</dc:creator>
+      <description>خاطره‌های سفرهای ۱۳۹۶ و ۱۳۹۷ در شمال غرب ایران؛ از ارومیه و دالامپر تا تبریز، کلیبر و جلفا.</description>
+      <enclosure url="https://caravanways.ir/media/b0930060bd37ceefac4b-og.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>هرمز؛ جزیره‌ای که از دیدنش خسته نمی‌شوم</title>
+      <link>https://caravanways.ir/fa/p/hormuz-island-colours/</link>
+      <guid isPermaLink="true">https://caravanways.ir/fa/p/hormuz-island-colours/</guid>
+      <pubDate>Sat, 26 Dec 2026 22:06:18 GMT</pubDate>
+      <dc:creator>مهران</dc:creator>
+      <description>چند سفر به هرمز، از سال ۲۰۲۰ تا ژانویه ۲۰۲۵؛ کوه‌های رنگی، غار رنگین‌کمان، غروب و شب‌های کنار دریا.</description>
+      <enclosure url="https://caravanways.ir/media/c84b6767ae498c329407-og.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>از افطار در تاشکند تا غروب خیوه؛ سفرنامهٔ ازبکستان، بخش چهارم</title>
+      <link>https://caravanways.ir/fa/p/uzbekistan-tashkent-khiva/</link>
+      <guid isPermaLink="true">https://caravanways.ir/fa/p/uzbekistan-tashkent-khiva/</guid>
+      <pubDate>Sat, 26 Dec 2026 21:45:26 GMT</pubDate>
+      <dc:creator>مهران</dc:creator>
+      <description>دلم می‌خواست این بار برای تاشکند وقت بگذارم. بعد هم با یک قطار شبانه راهی خیوه شدم؛ شهری که قدم زدن در کوچه‌هایش آدم را یاد چند قرن پیش می‌اندازد.</description>
+      <enclosure url="https://caravanways.ir/media/3692061ad12a0098b5c1-og.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>چند روز دور از آنتن؛ از سون‌کول تا آلا آرچا (قرقیزستان، قسمت دوم)</title>
+      <link>https://caravanways.ir/fa/p/kyrgyzstan-song-kul-ala-archa/</link>
+      <guid isPermaLink="true">https://caravanways.ir/fa/p/kyrgyzstan-song-kul-ala-archa/</guid>
+      <pubDate>Sat, 26 Dec 2026 21:35:22 GMT</pubDate>
+      <dc:creator>مهران</dc:creator>
+      <description>ادامهٔ سفر قرقیزستان؛ اسب‌سواری کنار دریاچه‌ای در ارتفاع سه هزار متری، یورت‌های عشایر و آخرین روزهای سفرم در کوهستان.</description>
+      <enclosure url="https://caravanways.ir/media/add8232071ada3ec8013-og.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>از اسکله‌های Windermere تا کوچه‌های Ambleside: روایت چند روز درنگ در سرزمین دریاچه‌ها</title>
+      <link>https://caravanways.ir/fa/p/england-lake-district-windermere/</link>
+      <guid isPermaLink="true">https://caravanways.ir/fa/p/england-lake-district-windermere/</guid>
+      <pubDate>Sat, 26 Dec 2026 09:40:44 GMT</pubDate>
+      <dc:creator>مهدی مغزی</dc:creator>
+      <description>سفری چندروزه با دوستان از Manchester به سرزمین دریاچه‌های انگلستان؛ خانه‌ای چوبی، اسکله‌ای کنار دریاچه، آبشاری در دل جنگل و قطارهایی که روز برگشت کنسل شدند.</description>
+      <enclosure url="https://caravanways.ir/media/3cffea83240dc110310d-og.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>باغ پرندگان تهران؛ یک پاییز رنگارنگ در لویزان</title>
+      <link>https://caravanways.ir/fa/p/iran-tehran-bird-garden/</link>
+      <guid isPermaLink="true">https://caravanways.ir/fa/p/iran-tehran-bird-garden/</guid>
+      <pubDate>Fri, 25 Dec 2026 09:13:45 GMT</pubDate>
+      <dc:creator>مهران</dc:creator>
+      <description>گردشی پاییزی با کتی در باغ پرندگان تهران؛ طاووس‌ها، برکه‌ها، مسیرهای درخت‌کاری‌شده و نکات کاربردی بازدید.</description>
+      <enclosure url="https://caravanways.ir/media/9bf839c6bfb0b53753eb-og.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>رودسر و دیدنی‌های اطرافش؛ از ساحل خزر تا جنگل‌های مه‌آلود گیلان و مازندران</title>
+      <link>https://caravanways.ir/fa/p/iran-rudsar-gilan-mazandaran/</link>
+      <guid isPermaLink="true">https://caravanways.ir/fa/p/iran-rudsar-gilan-mazandaran/</guid>
+      <pubDate>Fri, 25 Dec 2026 09:13:26 GMT</pubDate>
+      <dc:creator>مهران</dc:creator>
+      <description>سفرنامه‌ای برای کسانی که دوست دارند چند روز در رودسر بمانند، از ساحل لذت ببرند و هر روز گوشه‌ای متفاوت از شمال ایران را کشف کنند.</description>
+      <enclosure url="https://caravanways.ir/media/66a9e0705baf81a9078a-og.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>قشم، هرمز و هنگام در چهار روز، از چاهکوه تا دلفین‌های خلیج فارس</title>
+      <link>https://caravanways.ir/fa/p/iran-qeshm-hormuz-hengam/</link>
+      <guid isPermaLink="true">https://caravanways.ir/fa/p/iran-qeshm-hormuz-hengam/</guid>
+      <pubDate>Fri, 25 Dec 2026 09:13:06 GMT</pubDate>
+      <dc:creator>مهران</dc:creator>
+      <description>حاصل چند سفر من به قشم و جزیره‌های اطرافش، با یک برنامه چهارروزه و چند پیشنهاد برای کسانی که فرصت بیشتری دارند.</description>
+      <enclosure url="https://caravanways.ir/media/897d41a9bfd3de362201-og.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>روستای اساس، سوادکوه؛ چهار فصل در دل جنگل‌های مازندران</title>
+      <link>https://caravanways.ir/fa/p/iran-mazandaran-esas-village/</link>
+      <guid isPermaLink="true">https://caravanways.ir/fa/p/iran-mazandaran-esas-village/</guid>
+      <pubDate>Fri, 25 Dec 2026 09:12:46 GMT</pubDate>
+      <dc:creator>مهران</dc:creator>
+      <description>از شکوفه‌های فروردین و مه شهریور تا پاییز رنگارنگ و زمستان برفی؛ تجربه چند سفر ما به یکی از روستاهای محبوبمان در شمال ایران.</description>
+      <enclosure url="https://caravanways.ir/media/67572b9049bd0a0c836a-og.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>چهار فصل استان البرز؛ از آبشار یخ‌زده خور تا دشت‌های بهاری و بام طالقان</title>
+      <link>https://caravanways.ir/fa/p/iran-alborz-four-seasons/</link>
+      <guid isPermaLink="true">https://caravanways.ir/fa/p/iran-alborz-four-seasons/</guid>
+      <pubDate>Fri, 25 Dec 2026 09:12:20 GMT</pubDate>
+      <dc:creator>مهران</dc:creator>
+      <description>تجربه کوه‌پیمایی و طبیعت‌گردی در استان البرز، همراه با پیشنهادهایی برای سفر یک‌روزه و چندروزه در تمام فصل‌های سال.</description>
+      <enclosure url="https://caravanways.ir/media/ab0009a24047d8f2d57c-og.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>روشن کردن آتش در کمپ، از هوای خشک تا باران</title>
+      <link>https://caravanways.ir/fa/tips/campfire-safety/</link>
+      <guid isPermaLink="true">https://caravanways.ir/fa/tips/campfire-safety/</guid>
+      <pubDate>Sat, 12 Dec 2026 12:55:09 GMT</pubDate>
+      <dc:creator>مهران</dc:creator>
+      <description>روشن کردن آتش در کمپ، از هوای خشک تا باران</description>
+      <enclosure url="https://caravanways.ir/media/098a77e9d05c1d22a300-og.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>از کنار جاده تا هند؛ داستان هیچ‌هایک و هیپی‌ها</title>
+      <link>https://caravanways.ir/fa/tips/hitchhiking-hippie-trail/</link>
+      <guid isPermaLink="true">https://caravanways.ir/fa/tips/hitchhiking-hippie-trail/</guid>
+      <pubDate>Sat, 12 Dec 2026 12:55:07 GMT</pubDate>
+      <dc:creator>مهران</dc:creator>
+      <description>از کنار جاده تا هند؛ داستان هیچ‌هایک و هیپی‌ها</description>
+      <enclosure url="https://caravanways.ir/media/b11256aa65cb1da94a31-og.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>قبل از اینکه آنتن بپره، نقشه رو بگیر</title>
+      <link>https://caravanways.ir/fa/tips/offline-maps-me/</link>
+      <guid isPermaLink="true">https://caravanways.ir/fa/tips/offline-maps-me/</guid>
+      <pubDate>Sat, 12 Dec 2026 12:55:06 GMT</pubDate>
+      <dc:creator>مهران</dc:creator>
+      <description>قبل از اینکه آنتن بپره، نقشه رو بگیر</description>
+      <enclosure url="https://caravanways.ir/media/d5d9f07ebd3c849127d6-og.jpg" type="image/jpeg" length="0"/>
+    </item>
     <item>
       <title>از تاشکند تا فرغانه؛ سفرنامهٔ ازبکستان، بخش سوم</title>
       <link>https://caravanways.ir/fa/p/uzbekistan-fergana/</link>
@@ -19,52 +334,7 @@
       <pubDate>Sat, 12 Dec 2026 07:20:46 GMT</pubDate>
       <dc:creator>مهران</dc:creator>
       <description>یک هفته در درهٔ فرغانه: از کلاس دانشگاه و سفرهٔ افطار تا سفال ریشتان و ابریشم مارگیلان؛ و دوستی‌ای که سفرم را عوض کرد.</description>
-      <enclosure url="https://caravanways.ir/media/aad2570df7a8c94d0558-og.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>سمرقند؛ شهری که مسیر سفرم را عوض کرد (سفرنامهٔ ازبکستان، بخش دوم)</title>
-      <link>https://caravanways.ir/fa/p/uzbekistan-samarkand/</link>
-      <guid isPermaLink="true">https://caravanways.ir/fa/p/uzbekistan-samarkand/</guid>
-      <pubDate>Mon, 02 Nov 2026 15:16:37 GMT</pubDate>
-      <dc:creator>مهران</dc:creator>
-      <description>ریگستان، شاه زنده، بی‌بی‌خانم و رصدخانهٔ الغ‌بیگ؛ و آشنایی با دو استاد دانشگاه فرغانه که باعث شد پروازم را کنسل کنم و در ازبکستان بمانم.</description>
-      <enclosure url="https://caravanways.ir/media/4558db167447103ab699-og.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>از پنجکت تا بخارا؛ سفرنامهٔ ازبکستان (بخش اول)</title>
-      <link>https://caravanways.ir/fa/p/uzbekistan-panjakent-bukhara/</link>
-      <guid isPermaLink="true">https://caravanways.ir/fa/p/uzbekistan-panjakent-bukhara/</guid>
-      <pubDate>Mon, 02 Nov 2026 11:20:23 GMT</pubDate>
-      <dc:creator>مهران</dc:creator>
-      <description>بک‌پکری با یک کوله‌پشتی، زمینی از پنجکت تاجیکستان وارد ازبکستان می‌شود: شبی کوتاه در سمرقند، آرامگاه سامانیان، میدان پوی کلان، مدرسه‌های کاشی‌کاری‌شدهٔ بخارا و ردّ رودکی و شاعران فارسی‌گو در این سرزمین.</description>
-      <enclosure url="https://caravanways.ir/media/c25420db056b024f72c6-og.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>تاجیکستان؛ نوروز در خانه‌ی قدیمی ایران</title>
-      <link>https://caravanways.ir/fa/p/tajikistan-dushanbe-panjakent-nowruz/</link>
-      <guid isPermaLink="true">https://caravanways.ir/fa/p/tajikistan-dushanbe-panjakent-nowruz/</guid>
-      <pubDate>Sun, 01 Nov 2026 14:46:38 GMT</pubDate>
-      <dc:creator>مهران</dc:creator>
-      <description>نوروز ۱۴۰۳ در تاجیکستان، با کوله‌پشتی و تاکسی دربست: دوشنبه‌ی پر از شعر فارسی، دریاچه‌ی برفی اسکندرکول، سمنو و جشن نوروز پنجکنت به دعوت شهردار، و سفری که باعث شد برای اولین بار به ایرانی بودنم افتخار کنم.</description>
-      <enclosure url="https://caravanways.ir/media/e22720831c2a4523ffd6-og.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>ایران، تهران؛ باغ گیاه‌شناسی ملی ایران</title>
-      <link>https://caravanways.ir/fa/p/iran-tehran-botanical-garden/</link>
-      <guid isPermaLink="true">https://caravanways.ir/fa/p/iran-tehran-botanical-garden/</guid>
-      <pubDate>Sat, 31 Oct 2026 07:55:12 GMT</pubDate>
-      <dc:creator>مهران</dc:creator>
-      <description>صبحی پاییزی در بزرگ‌ترین باغ گیاه‌شناسی ایران، کنار اتوبان تهران–کرج: سروهای مسی، تونل‌های زرد زبان‌گنجشک، درخت‌های خاردار کنار دریاچه، و همه‌ی چیزهایی که برای بازدید باید بدانید.</description>
-      <enclosure url="https://caravanways.ir/media/30c852b7ce846ea9a80a-og.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>سفری که قرار نبود؛ از بیشکک تا ایسیک‌کول</title>
-      <link>https://caravanways.ir/fa/p/kyrgyzstan-bishkek-issyk-kul/</link>
-      <guid isPermaLink="true">https://caravanways.ir/fa/p/kyrgyzstan-bishkek-issyk-kul/</guid>
-      <pubDate>Fri, 30 Oct 2026 17:05:46 GMT</pubDate>
-      <dc:creator>مهران</dc:creator>
-      <description>بک‌پکری که قرار بود از لبنان و سوریه به ایران برگردد، سر از قرقیزستان درآورد: کتاب‌خوان‌های هواپیما، مهمان‌نوازی مردم بیشکک، یورت‌های عشایری، صخره‌های سرخ جتی‌اوغوز و دریاچه‌ای که یخ نمی‌زند.</description>
-      <enclosure url="https://caravanways.ir/media/7d5368a2a470e31a23fa-og.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://caravanways.ir/media/ab9d93685c11cc6ccdc5-og.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>کردستان عراق؛ سفری میان خاطرات جنگ، دوستی و مهمان‌نوازی</title>
@@ -73,7 +343,25 @@
       <pubDate>Sat, 12 Dec 2026 07:20:30 GMT</pubDate>
       <dc:creator>مهران</dc:creator>
       <description>از دیدار دوباره با یک دوست فرانسوی تا دره‌های رواندوز، شب‌های آکره، زیارتگاه لالش و خاطرات جنگ در سلیمانیه.</description>
-      <enclosure url="https://caravanways.ir/media/bce5ab3f55bfc41aca8f-og.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://caravanways.ir/media/1d211c9a7919d9e1ed0c-og.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>سمرقند؛ شهری که مسیر سفرم را عوض کرد (سفرنامهٔ ازبکستان، بخش دوم)</title>
+      <link>https://caravanways.ir/fa/p/uzbekistan-samarkand/</link>
+      <guid isPermaLink="true">https://caravanways.ir/fa/p/uzbekistan-samarkand/</guid>
+      <pubDate>Mon, 02 Nov 2026 15:16:37 GMT</pubDate>
+      <dc:creator>مهران</dc:creator>
+      <description>ریگستان، شاه زنده، بی‌بی‌خانم و رصدخانهٔ الغ‌بیگ؛ و آشنایی با دو استاد دانشگاه فرغانه که باعث شد پروازم را کنسل کنم و در ازبکستان بمانم.</description>
+      <enclosure url="https://caravanways.ir/media/45b906d383d357187a54-og.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>از پنجکت تا بخارا؛ سفرنامهٔ ازبکستان (بخش اول)</title>
+      <link>https://caravanways.ir/fa/p/uzbekistan-panjakent-bukhara/</link>
+      <guid isPermaLink="true">https://caravanways.ir/fa/p/uzbekistan-panjakent-bukhara/</guid>
+      <pubDate>Mon, 02 Nov 2026 11:20:23 GMT</pubDate>
+      <dc:creator>مهران</dc:creator>
+      <description>بک‌پکری با یک کوله‌پشتی، زمینی از پنجکت تاجیکستان وارد ازبکستان می‌شود: شبی کوتاه در سمرقند، آرامگاه سامانیان، میدان پوی کلان، مدرسه‌های کاشی‌کاری‌شدهٔ بخارا و ردّ رودکی و شاعران فارسی‌گو در این سرزمین.</description>
+      <enclosure url="https://caravanways.ir/media/9daaa3175799bfdf133d-og.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>سفر من به قلب ازبکستان: بخارا و سمرقند</title>
@@ -82,7 +370,34 @@
       <pubDate>Mon, 02 Nov 2026 08:41:10 GMT</pubDate>
       <dc:creator>دلنوزا</dc:creator>
       <description>سفر بهاری دیلنوزا در ماه رمضان به بخارا و سمرقند: کوچه‌های کهن بخارا، آرامگاه ۱۸ متری حضرت دانیال، کاشی‌های فیروزه‌ای شاه زنده و ریگستان، افطاری ساده سر راه، و دوستی تازه‌ای میان ازبکستان و ایران.</description>
-      <enclosure url="https://caravanways.ir/media/e89f15d1a51ae892bee0-og.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://caravanways.ir/media/4e4f5c23edc06bfbb3ee-og.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>تاجیکستان؛ نوروز در خانه‌ی قدیمی ایران</title>
+      <link>https://caravanways.ir/fa/p/tajikistan-dushanbe-panjakent-nowruz/</link>
+      <guid isPermaLink="true">https://caravanways.ir/fa/p/tajikistan-dushanbe-panjakent-nowruz/</guid>
+      <pubDate>Sun, 01 Nov 2026 14:46:38 GMT</pubDate>
+      <dc:creator>مهران</dc:creator>
+      <description>نوروز ۱۴۰۳ در تاجیکستان، با کوله‌پشتی و تاکسی دربست: دوشنبه‌ی پر از شعر فارسی، دریاچه‌ی برفی اسکندرکول، سمنو و جشن نوروز پنجکنت به دعوت شهردار، و سفری که باعث شد برای اولین بار به ایرانی بودنم افتخار کنم.</description>
+      <enclosure url="https://caravanways.ir/media/14b5d55c3ac03a117edf-og.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>ایران، تهران؛ باغ گیاه‌شناسی ملی ایران</title>
+      <link>https://caravanways.ir/fa/p/iran-tehran-botanical-garden/</link>
+      <guid isPermaLink="true">https://caravanways.ir/fa/p/iran-tehran-botanical-garden/</guid>
+      <pubDate>Sat, 31 Oct 2026 07:55:12 GMT</pubDate>
+      <dc:creator>مهران</dc:creator>
+      <description>صبحی پاییزی در بزرگ‌ترین باغ گیاه‌شناسی ایران، کنار اتوبان تهران–کرج: سروهای مسی، تونل‌های زرد زبان‌گنجشک، درخت‌های خاردار کنار دریاچه، و همه‌ی چیزهایی که برای بازدید باید بدانید.</description>
+      <enclosure url="https://caravanways.ir/media/1530dfcaed5ae7cd3ebc-og.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>سفری که قرار نبود؛ از بیشکک تا ایسیک‌کول</title>
+      <link>https://caravanways.ir/fa/p/kyrgyzstan-bishkek-issyk-kul/</link>
+      <guid isPermaLink="true">https://caravanways.ir/fa/p/kyrgyzstan-bishkek-issyk-kul/</guid>
+      <pubDate>Fri, 30 Oct 2026 17:05:46 GMT</pubDate>
+      <dc:creator>مهران</dc:creator>
+      <description>بک‌پکری که قرار بود از لبنان و سوریه به ایران برگردد، سر از قرقیزستان درآورد: کتاب‌خوان‌های هواپیما، مهمان‌نوازی مردم بیشکک، یورت‌های عشایری، صخره‌های سرخ جتی‌اوغوز و دریاچه‌ای که یخ نمی‌زند.</description>
+      <enclosure url="https://caravanways.ir/media/3cd8cacef04929282600-og.jpg" type="image/jpeg" length="0"/>
     </item>
   </channel>
 </rss>

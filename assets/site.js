@@ -1,7 +1,8 @@
 (function () {
   // ---------- راهنمای نام کشور/منطقه زیر نشانگر
   var tip = null;
-  document.querySelectorAll('.map-stage .map').forEach(function (svg) {
+  document.querySelectorAll('.map-stage .map, .map-box .map').forEach(function (svg) {
+    if (window.matchMedia && matchMedia('(hover: none)').matches) return;
     svg.addEventListener('mousemove', function (e) {
       var path = e.target.closest && e.target.closest('[data-name]');
       var name = path && path.getAttribute('data-name');
@@ -18,7 +19,7 @@
 
   // ---------- بستن منوی زبان با کلیک بیرون
   document.addEventListener('click', function (e) {
-    document.querySelectorAll('details.langs[open]').forEach(function (d) {
+    document.querySelectorAll('details.langs[open], details.menu[open]').forEach(function (d) {
       if (!d.contains(e.target)) d.removeAttribute('open');
     });
   });
@@ -97,6 +98,9 @@
   var note = document.getElementById('subscribe-note');
   if (!cfg || !form) return;
   var email = '';
+  // ایمیلی که در کارت عضویت صفحهٔ اول نوشته شده
+  var pre = new URLSearchParams(location.search).get('email');
+  if (pre) form.email.value = pre;
 
   function say(text, kind) {
     note.textContent = text;
@@ -167,7 +171,7 @@
   form.addEventListener('submit', function (e) {
     e.preventDefault();
     var body = { name: form.name.value.trim(), body: form.body.value.trim(), lang: cfg.lang };
-    if (!body.name || !body.body) return;
+    if (!body.body) return;
     note.textContent = '…';
     note.className = 'form-note';
     fetch('/api/posts/' + encodeURIComponent(form.dataset.post) + '/comments', {
@@ -236,6 +240,34 @@
   var email = '';
   var MAX_PHOTO = 10 * 1024 * 1024;
 
+  function fieldError(key, message) {
+    var field = form.elements.namedItem(key === 'lang' ? 'lang_native' : key);
+    var text = message || (cfg.errors || {})[key] || cfg.failed;
+    say(text, 'bad');
+    if (!field) return;
+    field.setAttribute('aria-invalid', 'true');
+    var id = 'apply-error-' + key;
+    var error = document.getElementById(id);
+    if (!error) {
+      error = document.createElement('span');
+      error.id = id;
+      error.className = 'field-error';
+      field.insertAdjacentElement('afterend', error);
+    }
+    error.textContent = text;
+    field.setAttribute('aria-describedby', id);
+    field.focus();
+  }
+  form.addEventListener('input', function (e) {
+    e.target.removeAttribute('aria-invalid');
+    var id = e.target.getAttribute('aria-describedby');
+    if (id && id.indexOf('apply-error-') === 0) {
+      var error = document.getElementById(id);
+      if (error) error.textContent = '';
+      e.target.removeAttribute('aria-describedby');
+    }
+  });
+
   function say(text, kind) {
     note.textContent = text;
     note.className = 'form-note ' + (kind || '');
@@ -253,11 +285,16 @@
 
   form.addEventListener('submit', function (e) {
     e.preventDefault();
-    var photo = form.photo.files[0];
-    if (photo && photo.size > MAX_PHOTO) return say(cfg.tooBig, 'bad');
+    var fields = form.elements;
+    if (!fields.namedItem('name').value.trim()) return fieldError('name');
+    if (!fields.email.value.trim() || !fields.email.validity.valid) return fieldError('email');
+    if (!fields.lang_native.value) return fieldError('lang');
+    if (!fields.about.value.trim()) return fieldError('about');
+    var photo = fields.photo.files[0];
+    if (photo && photo.size > MAX_PHOTO) return fieldError('photo', cfg.tooBig);
 
     var data = new FormData();
-    data.append('name', form.name.value.trim());
+    data.append('name', form.elements.namedItem('name').value.trim());
     data.append('email', form.email.value.trim());
     data.append('lang_native', form.lang_native.value);
     data.append('lang_form', cfg.lang);
@@ -265,7 +302,6 @@
     data.append('about', form.about.value.trim());
     data.append('links', form.links.value.trim());
     if (photo) data.append('photo', photo);
-    if (!data.get('name') || !data.get('email') || !data.get('lang_native') || !data.get('about')) return;
 
     say('…');
     fetch('/api/apply', { method: 'POST', body: data })
@@ -275,7 +311,11 @@
       })
       .then(function (res) {
         if (res.offsite) return offsite();
-        if (!res.ok) return say(res.b && res.b.error === 'photo' ? cfg.tooBig : cfg.failed, 'bad');
+        if (!res.ok) {
+          var key = res.b && res.b.error;
+          if (cfg.errors && cfg.errors[key]) return fieldError(key);
+          return say(cfg.failed, 'bad');
+        }
         if (res.b.already) return say(cfg.already, 'ok');
         email = form.email.value.trim();
         form.hidden = true;
@@ -302,6 +342,53 @@
 })();
 
 // ---------- زیرنویس عکس‌ها: پاراگرافی که فقط یک متن کج دارد و درست بعد از عکس/ویدئو آمده
+// Native selects retain keyboard and screen-reader support after filtering.
+document.querySelectorAll('[data-filter-select]').forEach(function (input) {
+  var select = document.getElementById(input.dataset.filterSelect);
+  if (!select) return;
+  var options = Array.from(select.options).map(function (o) { return { value: o.value, text: o.textContent }; });
+  var count = document.createElement('span');
+  count.className = 'filter-count';
+  count.setAttribute('role', 'status');
+  input.insertAdjacentElement('afterend', count);
+  input.hidden = false;
+  function normalize(s) { return s.toLocaleLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/ي/g, 'ی').replace(/ك/g, 'ک'); }
+  input.addEventListener('input', function () {
+    var selected = select.value;
+    var query = normalize(input.value.trim());
+    var matches = options.filter(function (o) { return !o.value || o.value === selected || normalize(o.text).includes(query); });
+    select.replaceChildren.apply(select, matches.map(function (o) { return new Option(o.text, o.value, false, o.value === selected); }));
+    var template = (window.APPLY_I18N || {}).matches || '{n}';
+    count.textContent = template.replace('{n}', matches.filter(function (o) { return o.value; }).length);
+  });
+});
+
+// The floating shortcut yields to content, controls, the keyboard and footer.
+(function () {
+  var fab = document.querySelector('.ask-fab');
+  if (!fab || document.body.classList.contains('home')) return;
+  var queued = false;
+  function update() {
+    queued = false;
+    var rect = fab.getBoundingClientRect();
+    function overlaps(node) {
+      var r = node.getBoundingClientRect();
+      return r.width > 0 && r.height > 0 && r.left < rect.right + 8 && r.right > rect.left - 8 && r.top < rect.bottom + 8 && r.bottom > rect.top - 8;
+    }
+    var focused = document.activeElement;
+    var blocked = !!document.querySelector('dialog[open], .lb:not([hidden])') ||
+      (focused && /^(INPUT|TEXTAREA|SELECT)$/.test(focused.tagName)) ||
+      Array.from(document.querySelectorAll('footer, main p, main a, main button, main input, main textarea, main select, main h1, main h2, main h3')).some(overlaps);
+    fab.classList.toggle('obstructed', !!blocked);
+    fab.setAttribute('aria-hidden', blocked ? 'true' : 'false');
+    fab.tabIndex = blocked ? -1 : 0;
+  }
+  function schedule() { if (!queued) { queued = true; requestAnimationFrame(update); } }
+  ['scroll', 'resize', 'focusin', 'focusout', 'click'].forEach(function (event) { window.addEventListener(event, schedule, { passive: true }); });
+  if (window.visualViewport) window.visualViewport.addEventListener('resize', schedule);
+  update();
+})();
+
 document.querySelectorAll('.story .prose img + p, .story .prose video + p').forEach(function (p) {
   var em = p.firstElementChild;
   if (em && em.tagName === 'EM' && p.children.length === 1 && em.textContent.trim() === p.textContent.trim()) {
@@ -368,7 +455,8 @@ document.querySelectorAll('.story .prose img + p, .story .prose video + p').forE
     idx = (i + pics.length) % pics.length;
     var p = pics[idx];
     s = 1; tx = 0; ty = 0; apply(false);
-    im.src = p.currentSrc || p.src;
+    // نمای بزرگ همیشه نسخهٔ کامل را نشان می‌دهد، حتی اگر صفحه نسخهٔ کوچک را گرفته باشد
+    im.src = p.getAttribute('srcset') ? p.src : (p.currentSrc || p.src);
     im.alt = p.alt || '';
     cap.textContent = p.closest('.cover') ? '' : (p.alt || '');
     cap.hidden = !cap.textContent;
@@ -507,4 +595,283 @@ document.querySelectorAll('.story .prose img + p, .story .prose video + p').forE
     if (!list().length) { box.classList.remove('dragging'); clamp(); apply(true); }
   });
   window.addEventListener('resize', function () { if (open) { clamp(); apply(false); } });
+})();
+
+// ---------- نقشه: مرز قرمز دور جایی که نشانگر یا انگشت رویش است (با سفرنامه یا بدون آن)
+(function () {
+  document.querySelectorAll('svg.map').forEach(function (svg) {
+    var layer = svg.querySelector('.shapes') || svg;
+    var line = null, cur = null;
+    function show(path) {
+      if (path === cur) return;
+      cur = path;
+      if (!path) { if (line) line.remove(); return; }
+      if (!line) {
+        line = document.createElementNS('http://www.w3.org/2000/svg', 'path');
+        line.setAttribute('class', 'place-outline');
+        line.setAttribute('aria-hidden', 'true');
+      }
+      line.setAttribute('d', path.getAttribute('d'));
+      layer.appendChild(line); // آخر از همه کشیده می‌شود تا همسایه‌ها رویش را نپوشانند
+    }
+    function pick(e) { return e.target.closest ? e.target.closest('.place[data-name]') : null; }
+    // موس: با رفتن روی هر جا؛ لمس: با زدن (روی گوشی بعد از لمس، رویداد خروج هم می‌آید و نباید مرز را پاک کند)
+    svg.addEventListener('pointerover', function (e) { if (e.pointerType === 'mouse') show(pick(e)); });
+    svg.addEventListener('pointerleave', function (e) { if (e.pointerType === 'mouse') show(null); });
+    svg.addEventListener('click', function (e) { show(pick(e)); });
+    document.addEventListener('click', function (e) { if (!svg.contains(e.target)) show(null); });
+  });
+})();
+
+// ---------- نقشه: بزرگ‌نمایی، جابه‌جایی، قطب‌نما و لمس دومرحله‌ای روی گوشی
+(function () {
+  var touchOnly = window.matchMedia && matchMedia('(hover: none)').matches;
+  document.querySelectorAll('[data-map-panel]').forEach(function (panel) {
+    var wrap = panel.querySelector('[data-map]');
+    var box = panel.querySelector('.map-box');
+    var touch = panel.querySelector('.map-touch');
+    if (!wrap || !box) return;
+    var s = 1, x = 0, y = 0, MAX = 4;
+    function apply() {
+      var w = wrap.clientWidth, h = wrap.clientHeight, lim = (s - 1) / 2;
+      x = Math.max(-w * lim, Math.min(w * lim, x));
+      y = Math.max(-h * lim, Math.min(h * lim, y));
+      box.style.transform = s === 1 ? '' : 'translate(' + x + 'px,' + y + 'px) scale(' + s + ')';
+      wrap.classList.toggle('zoomed', s > 1);
+    }
+    panel.querySelectorAll('[data-zoom]').forEach(function (b) {
+      b.addEventListener('click', function () {
+        var k = b.getAttribute('data-zoom');
+        if (k === 'in') s = Math.min(MAX, s * 1.5);
+        else if (k === 'out') { s = Math.max(1, s / 1.5); x /= 1.5; y /= 1.5; }
+        else { s = 1; x = 0; y = 0; }
+        apply();
+      });
+    });
+    // کشیدن نقشهٔ بزرگ‌شده؛ کلیک بعد از کشیدن حساب نمی‌شود
+    var drag = null, moved = false;
+    wrap.addEventListener('pointerdown', function (e) {
+      if (s === 1) return;
+      drag = { px: e.clientX, py: e.clientY, x: x, y: y }; moved = false;
+    });
+    window.addEventListener('pointermove', function (e) {
+      if (!drag) return;
+      var dx = e.clientX - drag.px, dy = e.clientY - drag.py;
+      if (Math.abs(dx) + Math.abs(dy) > 6) moved = true;
+      if (!moved) return;
+      box.style.transition = 'none';
+      x = drag.x + dx; y = drag.y + dy; apply();
+    });
+    window.addEventListener('pointerup', function () { if (drag) { box.style.transition = ''; drag = null; } });
+    wrap.addEventListener('click', function (e) {
+      if (moved) { e.preventDefault(); e.stopPropagation(); moved = false; return; }
+      if (!touchOnly || !touch) return;
+      // روی گوشی: لمس اول نام را نشان می‌دهد، لمس دوم یا پیوند زیر نقشه باز می‌کند
+      var a = e.target.closest && e.target.closest('svg a');
+      var link = touch.querySelector('a');
+      if (!a) {
+        // جای بدون سفرنامه: فقط نامش، بدون پیوند
+        var bare = e.target.closest && e.target.closest('svg [data-name]');
+        if (!bare) { touch.hidden = true; return; }
+        touch.dataset.href = '';
+        touch.querySelector('.name').textContent = bare.getAttribute('data-name');
+        link.hidden = true;
+        touch.hidden = false;
+        return;
+      }
+      var path = a.querySelector('[data-name]');
+      var href = a.getAttribute('href');
+      if (touch.dataset.href === href && !touch.hidden) return;
+      e.preventDefault();
+      touch.dataset.href = href;
+      touch.querySelector('.name').textContent = path ? path.getAttribute('data-name') : '';
+      link.href = href;
+      link.textContent = (touch.getAttribute('data-open') || '') + ' ↗';
+      link.hidden = false;
+      touch.hidden = false;
+    }, true);
+  });
+})();
+
+// ---------- زبانه‌ها (کارت عضویت)
+(function () {
+  document.querySelectorAll('[role=tablist]').forEach(function (list) {
+    var tabs = list.querySelectorAll('[role=tab]');
+    tabs.forEach(function (tab) {
+      tab.addEventListener('click', function () {
+        tabs.forEach(function (t) {
+          var on = t === tab;
+          t.setAttribute('aria-selected', on ? 'true' : 'false');
+          var pane = document.getElementById(t.getAttribute('aria-controls'));
+          if (pane) pane.hidden = !on;
+        });
+      });
+    });
+  });
+})();
+
+// ---------- صفحهٔ عضویت: انتخاب مهمان/نویسنده بدون بارگذاری دوباره و فرم مهمان
+(function () {
+  var choices = document.querySelectorAll('[data-join]');
+  choices.forEach(function (a) {
+    a.addEventListener('click', function (e) {
+      e.preventDefault();
+      var as = a.getAttribute('data-join');
+      choices.forEach(function (c) { if (c === a) c.setAttribute('aria-current', 'true'); else c.removeAttribute('aria-current'); });
+      document.querySelectorAll('.join-pane').forEach(function (p) { p.hidden = p.getAttribute('data-pane') !== as; });
+      history.replaceState(null, '', '?as=' + as);
+    });
+  });
+
+  var cfg = window.GUEST_I18N;
+  var form = document.getElementById('guest-form');
+  var confirmForm = document.getElementById('guest-confirm');
+  var note = document.getElementById('guest-note');
+  if (!cfg || !form) return;
+  var email = '';
+  function say(text, kind) { note.textContent = text; note.className = 'form-note ' + (kind || ''); }
+  function offsite() {
+    note.textContent = cfg.offsite + ' ';
+    note.className = 'form-note bad';
+    var a = document.createElement('a'); a.href = cfg.offsiteUrl; a.textContent = cfg.offsiteUrl; note.appendChild(a);
+  }
+  function post(url, body) {
+    return fetch(url, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(body) })
+      .then(function (r) {
+        if (r.status === 404 && !/json/.test(r.headers.get('content-type') || '')) return { offsite: true };
+        return r.json().then(function (b) { return { ok: r.ok, b: b }; });
+      });
+  }
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var body = { name: form.name.value.trim(), email: form.email.value.trim(), lang: form.lang.value, newsletter: form.newsletter.checked };
+    if (!body.name || !body.email) return;
+    say('…');
+    post('/api/join/guest', body).then(function (res) {
+      if (res.offsite) return offsite();
+      if (!res.ok) return say(cfg.failed, 'bad');
+      if (res.b.already) return say(cfg.already, 'ok');
+      email = body.email;
+      form.hidden = true; confirmForm.hidden = false;
+      say(cfg.sent); confirmForm.code.focus();
+    }).catch(function () { say(cfg.failed, 'bad'); });
+  });
+  confirmForm.addEventListener('submit', function (e) {
+    e.preventDefault();
+    say('…');
+    post('/api/join/guest/confirm', { email: email, code: confirmForm.code.value.trim() }).then(function (res) {
+      if (res.offsite) return offsite();
+      if (!res.ok) return say(cfg.wrong, 'bad');
+      confirmForm.hidden = true;
+      say(cfg.done, 'ok');
+    }).catch(function () { say(cfg.failed, 'bad'); });
+  });
+})();
+
+// ---------- «از کاروان بپرس»: پنجره و صفحهٔ مستقل
+// پاسخ از /api/ask می‌آید؛ روی نسخهٔ ایستا (بدون سرور) جست‌وجوی ساده در عنوان و خلاصه جایگزین است و این را می‌گوید.
+(function () {
+  var cfg = window.ASK_I18N;
+  if (!cfg) return;
+  var dialog = document.getElementById('ask-dialog');
+  var DIRS = { fa: 'rtl' };
+  var NAMES = {};
+  document.querySelectorAll('.ask-form select[name=l] option').forEach(function (o) { NAMES[o.value] = o.textContent; });
+
+  function esc(s) {
+    return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) {
+      return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
+    });
+  }
+  function render(out, res, simple) {
+    if (res.status === 'clarify') { out.innerHTML = '<p class="ask-msg">' + esc(cfg.clarify) + '</p>'; return; }
+    if (!res.results || !res.results.length) { out.innerHTML = '<p class="ask-msg">' + esc(cfg.noDoc) + '</p>'; return; }
+    out.innerHTML = (simple ? '<p class="ask-msg">' + esc(cfg.simple) + '</p>' : '') +
+      (res.otherLang ? '<p class="ask-msg">' + esc(cfg.other) + '</p>' : '') +
+      '<ol class="ask-results">' + res.results.map(function (r, i) {
+        var prev = res.results[i - 1];
+        var same = prev && prev.slug && prev.slug === r.slug && prev.lang === r.lang;
+        return '<li class="ask-hit' + (same ? ' more' : '') + '" lang="' + esc(r.lang) + '" dir="' + (DIRS[r.lang] || 'ltr') + '">' +
+          (same ? '' : '<span class="kind">' + esc(r.kind === 'tip' ? cfg.tip : cfg.story) + (r.lang !== cfg.lang && NAMES[r.lang] ? ' · ' + esc(NAMES[r.lang]) : '') + '</span>' +
+          '<b class="title">' + esc(r.title) + '</b>') +
+          (r.heading ? '<span class="sec">' + esc(r.heading) + '</span>' : '') +
+          (r.snippet ? '<p class="snip">' + esc(r.snippet) + '</p>' : '') +
+          '<a class="open" href="' + esc(r.url) + '">' + esc(cfg.open) + ' ↗</a></li>';
+      }).join('') + '</ol>';
+  }
+
+  // جایگزین ایستا: نمایهٔ search-{lang}.json
+  var indexes = {};
+  function norm(s) {
+    return String(s || '').toLowerCase().replace(/[يى]/g, 'ی').replace(/ك/g, 'ک').replace(/[ً-ٟ‌]/g, '')
+      .normalize('NFD').replace(/[̀-ͯ]/g, '');
+  }
+  function simpleAsk(q, lang) {
+    var url = cfg.index.replace(/search-[a-z]+\.json$/, 'search-' + lang + '.json');
+    var p = indexes[lang] || (indexes[lang] = fetch(url).then(function (r) { return r.json(); }));
+    return p.then(function (rows) {
+      var words = norm(q).split(/[^\p{L}\p{N}]+/u).filter(function (w) { return w.length > 2; });
+      if (!words.length) return { status: 'clarify', results: [] };
+      var hits = rows.map(function (r) {
+        var hay = norm([r.t, r.s, r.c, r.r].join(' '));
+        var n = words.filter(function (w) { return hay.indexOf(w.slice(0, Math.max(3, w.length - 2))) >= 0; }).length;
+        return { r: r, n: n };
+      }).filter(function (x) { return x.n / words.length >= 0.5; }).sort(function (a, b) { return b.n - a.n; }).slice(0, 3);
+      return { status: hits.length ? 'ok' : 'none', results: hits.map(function (x) {
+        return { kind: x.r.k || 'story', lang: x.r.l || lang, title: x.r.t, snippet: x.r.s, url: x.r.u };
+      }) };
+    });
+  }
+
+  function ask(form) {
+    var out = form.parentNode.querySelector('.ask-out');
+    var q = form.q.value.trim();
+    var lang = form.l ? form.l.value : cfg.lang;
+    if (!q) return;
+    out.innerHTML = '<p class="ask-msg">…</p>';
+    fetch('/api/ask?q=' + encodeURIComponent(q) + '&lang=' + encodeURIComponent(lang))
+      .then(function (r) {
+        if (!r.ok || !/json/.test(r.headers.get('content-type') || '')) throw new Error('static');
+        return r.json();
+      })
+      .then(function (res) { render(out, res, false); })
+      .catch(function () {
+        simpleAsk(q, lang).then(function (res) { render(out, res, true); })
+          .catch(function () { out.innerHTML = '<p class="ask-msg">' + esc(cfg.failed) + '</p>'; });
+      });
+  }
+
+  document.querySelectorAll('.ask-form').forEach(function (form) {
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      if (!dialog || !dialog.contains(form)) history.replaceState(null, '', '?q=' + encodeURIComponent(form.q.value) + '&l=' + (form.l ? form.l.value : cfg.lang));
+      ask(form);
+    });
+    var ex = form.querySelector('.ask-example');
+    if (ex) ex.addEventListener('click', function () { form.q.value = ex.getAttribute('data-example'); ask(form); });
+    if (form.l) form.l.addEventListener('change', function () { form.q.setAttribute('lang', form.l.value); });
+  });
+
+  if (!dialog || typeof dialog.showModal !== 'function') return;
+  document.querySelectorAll('[data-ask]').forEach(function (a) {
+    a.addEventListener('click', function (e) {
+      e.preventDefault();
+      var menu = a.closest('details'); if (menu) menu.removeAttribute('open');
+      dialog.showModal();
+      var input = dialog.querySelector('input[name=q]'); if (input) input.focus();
+    });
+  });
+  // در فیلد جست‌وجو Esc اول متن را پاک می‌کند؛ این‌جا یک بار کافی است
+  dialog.addEventListener('keydown', function (e) { if (e.key === 'Escape') { e.preventDefault(); dialog.close(); } });
+  dialog.addEventListener('click', function (e) {
+    if (e.target === dialog || (e.target.closest && e.target.closest('[data-close]'))) dialog.close();
+  });
+})();
+
+// نصب روی گوشی/لپ‌تاپ: service worker فقط روی سایت اصلی (ریشهٔ دامنه)، نه در کپی‌های زیرمسیر
+(() => {
+  if (!('serviceWorker' in navigator) || location.protocol !== 'https:' && location.hostname !== 'localhost') return;
+  const m = document.querySelector('link[rel=manifest]');
+  if (!m || !m.getAttribute('href').startsWith('/manifest-')) return;
+  window.addEventListener('load', () => navigator.serviceWorker.register('/caravanways-site/sw.js', { scope: '/' }).catch(() => {}));
 })();

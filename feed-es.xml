@@ -1,17 +1,341 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
   <channel>
-    <title>Caravanways</title>
+    <title>Caravan Ways</title>
     <link>https://caravanways.ir/es/</link>
     <atom:link rel="self" type="application/rss+xml" href="https://caravanways.ir/feed-es.xml"/>
     <description>Relatos de viaje, país por país</description>
     <language>es</language>
-    <lastBuildDate>Sat, 12 Dec 2026 07:32:12 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 11:31:32 GMT</lastBuildDate>
     <image>
-      <url>https://caravanways.ir/assets/og.png</url>
-      <title>Caravanways</title>
+      <url>https://caravanways.ir/assets/og.png?v=03d14cfccd</url>
+      <title>Caravan Ways</title>
       <link>https://caravanways.ir/es/</link>
     </image>
+    <item>
+      <title>Del atardecer en Rishehr a la montaña de sal de Jashak y las gargantas de Kangan</title>
+      <link>https://caravanways.ir/es/p/iran-bushehr-rishehr-jashak-kangan/</link>
+      <guid isPermaLink="true">https://caravanways.ir/es/p/iran-bushehr-rishehr-jashak-kangan/</guid>
+      <pubDate>Sun, 27 Dec 2026 11:31:28 GMT</pubDate>
+      <dc:creator>Mehran</dc:creator>
+      <description>Recuerdos de Bushehr, desde la playa de Rishehr y el casco antiguo hasta la montaña de sal de Jashak y las gargantas de Kangan.</description>
+      <enclosure url="https://caravanways.ir/media/34659058913d62516198-og.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Arfadeh: del bosque naranja a la cumbre nevada</title>
+      <link>https://caravanways.ir/es/p/iran-arfadeh-autumn-summit/</link>
+      <guid isPermaLink="true">https://caravanways.ir/es/p/iran-arfadeh-autumn-summit/</guid>
+      <pubDate>Sun, 27 Dec 2026 11:31:18 GMT</pubDate>
+      <dc:creator>Mehran</dc:creator>
+      <description>Recuerdos de una ascensión a Arfadeh a finales de 2023 y de una visita otoñal posterior: bosque naranja, praderas verdes y nieve.</description>
+      <enclosure url="https://caravanways.ir/media/70e60c3e25c8648c4123-og.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Kish: del atardecer junto al Barco Griego a una pequeña vuelta al mundo</title>
+      <link>https://caravanways.ir/es/p/iran-kish-greek-ship-winter-2024/</link>
+      <guid isPermaLink="true">https://caravanways.ir/es/p/iran-kish-greek-ship-winter-2024/</guid>
+      <pubDate>Sun, 27 Dec 2026 11:15:16 GMT</pubDate>
+      <dc:creator>Mehran</dc:creator>
+      <description>Recuerdos de Kish: un atardecer junto al mar, el jardín de aves y exhibiciones que evocaban distintos países.</description>
+      <enclosure url="https://caravanways.ir/media/a14f36c4a37b0da28855-og.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>De la tienda junto a la presa de Dez a una noche en un mudhif</title>
+      <link>https://caravanways.ir/es/p/iran-khuzestan-dez-shahyun-minoo-2021/</link>
+      <guid isPermaLink="true">https://caravanways.ir/es/p/iran-khuzestan-dez-shahyun-minoo-2021/</guid>
+      <pubDate>Sun, 27 Dec 2026 11:00:25 GMT</pubDate>
+      <dc:creator>Mehran</dc:creator>
+      <description>Juzestán: mi viaje de invierno desde la presa de Dez y Shahyun hasta Abadán y la isla de Minoo, febrero de 2021.</description>
+      <enclosure url="https://caravanways.ir/media/352891d9240dde5c51c8-og.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Mi primera mochila, mi primer viaje: de Shiraz a los amigos que conocí por el camino</title>
+      <link>https://caravanways.ir/es/p/iran-first-backpacking-shiraz/</link>
+      <guid isPermaLink="true">https://caravanways.ir/es/p/iran-first-backpacking-shiraz/</guid>
+      <pubDate>Sun, 27 Dec 2026 11:00:18 GMT</pubDate>
+      <dc:creator>Mehran</dc:creator>
+      <description>Un recuerdo de mis primeros viajes de mochilero, relatado en enero de 2020</description>
+      <enclosure url="https://caravanways.ir/media/e9e28341636a71d69be7-og.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Un cumpleaños en ruta: de los callejones de Yazd al castillo de Narin en Meybod</title>
+      <link>https://caravanways.ir/es/p/iran-yazd-meybod-2018/</link>
+      <guid isPermaLink="true">https://caravanways.ir/es/p/iran-yazd-meybod-2018/</guid>
+      <pubDate>Sun, 27 Dec 2026 09:05:34 GMT</pubDate>
+      <dc:creator>Mehran</dc:creator>
+      <description>Un cumpleaños en ruta: de los callejones de Yazd al castillo de Narin en Meybod</description>
+      <enclosure url="https://caravanways.ir/media/7862ad1bb9564f1e205e-og.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Ilam: de una cueva de montaña y la garganta de Kaferin al castillo Vali</title>
+      <link>https://caravanways.ir/es/p/iran-ilam-kaferin-vali-castle/</link>
+      <guid isPermaLink="true">https://caravanways.ir/es/p/iran-ilam-kaferin-vali-castle/</guid>
+      <pubDate>Sun, 27 Dec 2026 09:05:19 GMT</pubDate>
+      <dc:creator>Mehran</dc:creator>
+      <description>Recuerdos de mi viaje a Ilam a comienzos de la primavera de 2019, que repasé en junio de 2020, y de visitas posteriores.</description>
+      <enclosure url="https://caravanways.ir/media/fbb1015a43e720cc4bc2-og.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>De las luces de Paveh al Nowruz en Kurdistán: mis recuerdos de Hawraman</title>
+      <link>https://caravanways.ir/es/p/iran-hawraman-paveh-kurdistan-nowruz/</link>
+      <guid isPermaLink="true">https://caravanways.ir/es/p/iran-hawraman-paveh-kurdistan-nowruz/</guid>
+      <pubDate>Sun, 27 Dec 2026 09:00:23 GMT</pubDate>
+      <dc:creator>Mehran</dc:creator>
+      <description>Recuerdos de distintos viajes por el oeste de Irán: Paveh de noche, los caminos nevados y verdes de Hawraman y el Nowruz de 2019 en Kurdistán.</description>
+      <enclosure url="https://caravanways.ir/media/3841b6673830a9205d27-og.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Armenia: un viaje corto y un recuerdo que perduró</title>
+      <link>https://caravanways.ir/es/p/armenia-memories-2017/</link>
+      <guid isPermaLink="true">https://caravanways.ir/es/p/armenia-memories-2017/</guid>
+      <pubDate>Sun, 27 Dec 2026 08:55:18 GMT</pubDate>
+      <dc:creator>Mehran</dc:creator>
+      <description>Recuerdos de mi álbum de Armenia de 2017, que volví a compartir en septiembre de 2018, y una reflexión que escribí aquel noviembre.</description>
+      <enclosure url="https://caravanways.ir/media/9eaed02bfe8bb6c961cb-og.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Un día lluvioso, de Takht-e Soleyman a Zendan-e Soleyman</title>
+      <link>https://caravanways.ir/es/p/iran-takht-zendan-soleyman/</link>
+      <guid isPermaLink="true">https://caravanways.ir/es/p/iran-takht-zendan-soleyman/</guid>
+      <pubDate>Sun, 27 Dec 2026 07:40:15 GMT</pubDate>
+      <dc:creator>Mehran</dc:creator>
+      <description>Nuestra primera parada del viaje del 16 de agosto de 2025 fue el lago turquesa de Takht-e Soleyman, seguida de una caminata hacia Zendan-e Soleyman.</description>
+      <enclosure url="https://caravanways.ir/media/62192189565d44d860c5-og.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Cuatro días de senderismo en Eshkevarat: de los prados de altura al bosque y las nubes</title>
+      <link>https://caravanways.ir/es/p/iran-eshkevarat-trek-2020/</link>
+      <guid isPermaLink="true">https://caravanways.ir/es/p/iran-eshkevarat-trek-2020/</guid>
+      <pubDate>Sun, 27 Dec 2026 07:25:34 GMT</pubDate>
+      <dc:creator>Mehran</dc:creator>
+      <description>Una caminata de cuatro días por Guilán, en 2020</description>
+      <enclosure url="https://caravanways.ir/media/c71b75f88f8ee32a6695-og.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Del tren a Kandy a una cascada entre las plantaciones de té de Nuwara Eliya</title>
+      <link>https://caravanways.ir/es/p/srilanka-kandy-nuwara-eliya-2018/</link>
+      <guid isPermaLink="true">https://caravanways.ir/es/p/srilanka-kandy-nuwara-eliya-2018/</guid>
+      <pubDate>Sun, 27 Dec 2026 07:21:29 GMT</pubDate>
+      <dc:creator>Mehran</dc:creator>
+      <description>Del tren a Kandy a una cascada entre las plantaciones de té de Nuwara Eliya</description>
+      <enclosure url="https://caravanways.ir/media/443ae4e6febec3c3814f-og.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Unos días junto al océano, de Mirissa a la despedida en Negombo</title>
+      <link>https://caravanways.ir/es/p/sri-lanka-mirissa-negombo/</link>
+      <guid isPermaLink="true">https://caravanways.ir/es/p/sri-lanka-mirissa-negombo/</guid>
+      <pubDate>Sun, 27 Dec 2026 07:21:09 GMT</pubDate>
+      <dc:creator>Mehran</dc:creator>
+      <description>Cuarta parte de mi viaje a Sri Lanka: las playas de Mirissa y Hikkaduwa, bicicleta por Bentota y los últimos días en Negombo, diciembre de 2018.</description>
+      <enclosure url="https://caravanways.ir/media/aab6aa9aba9d8ddcba20-og.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Del amanecer desde el avión a los templos de Colombo</title>
+      <link>https://caravanways.ir/es/p/sri-lanka-colombo-2018/</link>
+      <guid isPermaLink="true">https://caravanways.ir/es/p/sri-lanka-colombo-2018/</guid>
+      <pubDate>Sun, 27 Dec 2026 07:20:59 GMT</pubDate>
+      <dc:creator>Mehran</dc:creator>
+      <description>Mi primer día en Sri Lanka, en 2018</description>
+      <enclosure url="https://caravanways.ir/media/c556c8a1051f6e80835f-og.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>De los escalones del pico de Adán a la niebla de Ella</title>
+      <link>https://caravanways.ir/es/p/sri-lanka-adams-peak-ella-2018/</link>
+      <guid isPermaLink="true">https://caravanways.ir/es/p/sri-lanka-adams-peak-ella-2018/</guid>
+      <pubDate>Sun, 27 Dec 2026 07:20:41 GMT</pubDate>
+      <dc:creator>Mehran</dc:creator>
+      <description>Tercera parte de mi viaje a Sri Lanka en diciembre de 2018: una subida nocturna al pico de Adán, una mañana entre nubes y varios días de senderismo en Ella.</description>
+      <enclosure url="https://caravanways.ir/media/e6438f0306698a8c96f1-og.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Parsian: tres viajes desde el paso de los enamorados hasta Boochir y la playa de Mokassar</title>
+      <link>https://caravanways.ir/es/p/iran-parsian-bandar-mogham-2020-2022/</link>
+      <guid isPermaLink="true">https://caravanways.ir/es/p/iran-parsian-bandar-mogham-2020-2022/</guid>
+      <pubDate>Sun, 27 Dec 2026 07:20:25 GMT</pubDate>
+      <dc:creator>Mehran</dc:creator>
+      <description>Parsian: tres viajes desde el paso de los enamorados hasta Boochir y la playa de Mokassar</description>
+      <enclosure url="https://caravanways.ir/media/59c3162b5adb527ed833-og.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Pokhara: días tranquilos y lluviosos junto al lago</title>
+      <link>https://caravanways.ir/es/p/nepal-pokhara-phewa-2019/</link>
+      <guid isPermaLink="true">https://caravanways.ir/es/p/nepal-pokhara-phewa-2019/</guid>
+      <pubDate>Sun, 27 Dec 2026 07:10:43 GMT</pubDate>
+      <dc:creator>Mehran</dc:creator>
+      <description>Después del bullicio de Katmandú fui a Pokhara, una ciudad que disfruté explorando pese a pasar dos días enfermo en el hostal.</description>
+      <enclosure url="https://caravanways.ir/media/733c8ba24b56d066f7c4-og.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Unos días en las montañas de Nepal: de Pokhara a la despedida</title>
+      <link>https://caravanways.ir/es/p/nepal-annapurna-sarangkot/</link>
+      <guid isPermaLink="true">https://caravanways.ir/es/p/nepal-annapurna-sarangkot/</guid>
+      <pubDate>Sun, 27 Dec 2026 07:10:29 GMT</pubDate>
+      <dc:creator>Mehran</dc:creator>
+      <description>Tercera parte de mi viaje a Nepal en 2019: caminar por pueblos de montaña, la hospitalidad de sus habitantes y el amanecer en Sarangkot.</description>
+      <enclosure url="https://caravanways.ir/media/e34597e593f5e5d6e0b7-og.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Nepal con una mochila de cuatro kilos: de Bhaktapur a Katmandú</title>
+      <link>https://caravanways.ir/es/p/nepal-bhaktapur-kathmandu-2019/</link>
+      <guid isPermaLink="true">https://caravanways.ir/es/p/nepal-bhaktapur-kathmandu-2019/</guid>
+      <pubDate>Sun, 27 Dec 2026 07:00:26 GMT</pubDate>
+      <dc:creator>Mehran</dc:creator>
+      <description>Primera parte de mi viaje a Nepal en 2019: llegar con una mochila ligera, hacer mis primeros amigos y recorrer las ciudades del valle de Katmandú.</description>
+      <enclosure url="https://caravanways.ir/media/e6c46ed48104003c9448-og.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>De Lafur a Darasaleh, Chort y Filband: recuerdos de varios viajes por Mazandarán</title>
+      <link>https://caravanways.ir/es/p/iran-mazandaran-lafour-filband/</link>
+      <guid isPermaLink="true">https://caravanways.ir/es/p/iran-mazandaran-lafour-filband/</guid>
+      <pubDate>Sun, 27 Dec 2026 06:50:26 GMT</pubDate>
+      <dc:creator>Mehran</dc:creator>
+      <description>Recuerdos de varios viajes por Mazandarán, desde las cascadas de Tirkon y los bosques de Lafur hasta Darasaleh, Chort, Filband y Baliran.</description>
+      <enclosure url="https://caravanways.ir/media/866f76e49060fb18eba4-og.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Tabas: del manantial Morteza Ali al atardecer del desierto de Boshruyeh y Kal-e Jenni</title>
+      <link>https://caravanways.ir/es/p/iran-tabas-boshruyeh-kal-jeni/</link>
+      <guid isPermaLink="true">https://caravanways.ir/es/p/iran-tabas-boshruyeh-kal-jeni/</guid>
+      <pubDate>Sun, 27 Dec 2026 06:40:40 GMT</pubDate>
+      <dc:creator>Mehran</dc:creator>
+      <description>En enero de 2021 recorrimos un manantial de aguas templadas y frías, el casco antiguo de Boshruyeh, el desierto al atardecer y el cañón de Kal-e Jenni.</description>
+      <enclosure url="https://caravanways.ir/media/846cc637a26fe3a14a0f-og.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Echando de menos el lago Gahar y el valle de Neygah</title>
+      <link>https://caravanways.ir/es/p/iran-gahar-neygah/</link>
+      <guid isPermaLink="true">https://caravanways.ir/es/p/iran-gahar-neygah/</guid>
+      <pubDate>Sun, 27 Dec 2026 06:40:21 GMT</pubDate>
+      <dc:creator>Mehran</dc:creator>
+      <description>Recuerdos del lago Gahar y el valle de Neygah en Lorestán: agua transparente, un cielo estrellado y compañeros que aún recuerdo.</description>
+      <enclosure url="https://caravanways.ir/media/49bb0f652c3b60e7d150-og.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>De Van a Hasankeyf: recuerdos de mi viaje por el sureste de Turquía</title>
+      <link>https://caravanways.ir/es/p/turkey-southeast-van-hasankeyf/</link>
+      <guid isPermaLink="true">https://caravanways.ir/es/p/turkey-southeast-van-hasankeyf/</guid>
+      <pubDate>Sun, 27 Dec 2026 06:30:44 GMT</pubDate>
+      <dc:creator>Mehran</dc:creator>
+      <description>Un autobús nocturno hasta Diyarbakır, paseos por los callejones de piedra de Mardin y Midyat, y el viaje a Şanlıurfa y Hasankeyf, en septiembre de 2018.</description>
+      <enclosure url="https://caravanways.ir/media/6ab3939edb7e313fc7ea-og.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>De los salares de Urmía a los bosques de niebla de Kaleybar</title>
+      <link>https://caravanways.ir/es/p/iran-northwest-urmia-kaleybar/</link>
+      <guid isPermaLink="true">https://caravanways.ir/es/p/iran-northwest-urmia-kaleybar/</guid>
+      <pubDate>Sun, 27 Dec 2026 06:30:28 GMT</pubDate>
+      <dc:creator>Mehran</dc:creator>
+      <description>Recuerdos de viajes por el noroeste de Irán en 2017 y 2018, desde Urmía y Dalampir hasta Tabriz, Kaleybar y Jolfa.</description>
+      <enclosure url="https://caravanways.ir/media/b0930060bd37ceefac4b-og.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Ormuz: la isla que nunca me canso de visitar</title>
+      <link>https://caravanways.ir/es/p/hormuz-island-colours/</link>
+      <guid isPermaLink="true">https://caravanways.ir/es/p/hormuz-island-colours/</guid>
+      <pubDate>Sat, 26 Dec 2026 22:06:18 GMT</pubDate>
+      <dc:creator>Mehran</dc:creator>
+      <description>Varios viajes a Ormuz, desde 2020 hasta enero de 2025: montañas de colores, la Cueva del Arcoíris, atardeceres y noches frente al mar.</description>
+      <enclosure url="https://caravanways.ir/media/c84b6767ae498c329407-og.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Del iftar en Taskent al atardecer en Jiva: viaje por Uzbekistán, cuarta parte</title>
+      <link>https://caravanways.ir/es/p/uzbekistan-tashkent-khiva/</link>
+      <guid isPermaLink="true">https://caravanways.ir/es/p/uzbekistan-tashkent-khiva/</guid>
+      <pubDate>Sat, 26 Dec 2026 21:45:26 GMT</pubDate>
+      <dc:creator>Mehran</dc:creator>
+      <description>Esta vez quería dedicarle tiempo a Taskent. Después tomaría un tren nocturno a Jiva, donde los callejones de la ciudad antigua hacen sentir que uno retrocede varios siglos.</description>
+      <enclosure url="https://caravanways.ir/media/3692061ad12a0098b5c1-og.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Unos días sin cobertura: de Song-Kul a Ala-Archa (Kirguistán, segunda parte)</title>
+      <link>https://caravanways.ir/es/p/kyrgyzstan-song-kul-ala-archa/</link>
+      <guid isPermaLink="true">https://caravanways.ir/es/p/kyrgyzstan-song-kul-ala-archa/</guid>
+      <pubDate>Sat, 26 Dec 2026 21:35:22 GMT</pubDate>
+      <dc:creator>Mehran</dc:creator>
+      <description>La continuación de mi viaje por Kirguistán: a caballo junto a un lago a tres mil metros de altitud, las yurtas de los nómadas y los últimos días entre montañas.</description>
+      <enclosure url="https://caravanways.ir/media/add8232071ada3ec8013-og.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>De los embarcaderos de Windermere a las callejuelas de Ambleside: unos días sin prisa en la tierra de los lagos</title>
+      <link>https://caravanways.ir/es/p/england-lake-district-windermere/</link>
+      <guid isPermaLink="true">https://caravanways.ir/es/p/england-lake-district-windermere/</guid>
+      <pubDate>Sat, 26 Dec 2026 09:40:44 GMT</pubDate>
+      <dc:creator>Mahdi Maghzi</dc:creator>
+      <description>Un viaje corto con amigos desde Mánchester a la tierra de los lagos de Inglaterra: una casa de madera que cruje, un embarcadero al atardecer, una cascada en el bosque y el día en que cancelaron los trenes.</description>
+      <enclosure url="https://caravanways.ir/media/3cffea83240dc110310d-og.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Jardín de Aves de Teherán: un otoño lleno de color en Lavizán</title>
+      <link>https://caravanways.ir/es/p/iran-tehran-bird-garden/</link>
+      <guid isPermaLink="true">https://caravanways.ir/es/p/iran-tehran-bird-garden/</guid>
+      <pubDate>Fri, 25 Dec 2026 09:13:45 GMT</pubDate>
+      <dc:creator>Mehran</dc:creator>
+      <description>Un paseo otoñal con Kati por el Jardín de Aves de Teherán: pavos reales, estanques, senderos arbolados y consejos prácticos.</description>
+      <enclosure url="https://caravanways.ir/media/9bf839c6bfb0b53753eb-og.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Rudsar y sus alrededores: de la costa del Caspio a los bosques neblinosos de Guilán y Mazandarán</title>
+      <link>https://caravanways.ir/es/p/iran-rudsar-gilan-mazandaran/</link>
+      <guid isPermaLink="true">https://caravanways.ir/es/p/iran-rudsar-gilan-mazandaran/</guid>
+      <pubDate>Fri, 25 Dec 2026 09:13:26 GMT</pubDate>
+      <dc:creator>Mehran</dc:creator>
+      <description>Una crónica de viaje para quienes quieran pasar unos días en Rudsar, disfrutar de la playa y descubrir cada día un rincón diferente del norte de Irán.</description>
+      <enclosure url="https://caravanways.ir/media/66a9e0705baf81a9078a-og.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Cuatro días en Qeshm, Ormuz y Hengam, de Chahkooh a los delfines</title>
+      <link>https://caravanways.ir/es/p/iran-qeshm-hormuz-hengam/</link>
+      <guid isPermaLink="true">https://caravanways.ir/es/p/iran-qeshm-hormuz-hengam/</guid>
+      <pubDate>Fri, 25 Dec 2026 09:13:06 GMT</pubDate>
+      <dc:creator>Mehran</dc:creator>
+      <description>Una ruta que reúne varios de mis viajes por las islas iraníes del golfo Pérsico y algunas ideas para quedarse más tiempo.</description>
+      <enclosure url="https://caravanways.ir/media/897d41a9bfd3de362201-og.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Esas, Savadkuh: cuatro estaciones en los bosques de Mazandarán</title>
+      <link>https://caravanways.ir/es/p/iran-mazandaran-esas-village/</link>
+      <guid isPermaLink="true">https://caravanways.ir/es/p/iran-mazandaran-esas-village/</guid>
+      <pubDate>Fri, 25 Dec 2026 09:12:46 GMT</pubDate>
+      <dc:creator>Mehran</dc:creator>
+      <description>De las flores primaverales y la niebla de septiembre al otoño multicolor y el invierno nevado: nuestras visitas a una de nuestras aldeas favoritas del norte de Irán.</description>
+      <enclosure url="https://caravanways.ir/media/67572b9049bd0a0c836a-og.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Las cuatro estaciones de la provincia de Alborz: de la cascada helada de Khor a las praderas primaverales y el techo de Taleqán</title>
+      <link>https://caravanways.ir/es/p/iran-alborz-four-seasons/</link>
+      <guid isPermaLink="true">https://caravanways.ir/es/p/iran-alborz-four-seasons/</guid>
+      <pubDate>Fri, 25 Dec 2026 09:12:20 GMT</pubDate>
+      <dc:creator>Mehran</dc:creator>
+      <description>Experiencias de senderismo y exploración de la naturaleza en la provincia de Alborz, acompañadas de propuestas para excursiones de un día y viajes de varios días en todas las estaciones del año.</description>
+      <enclosure url="https://caravanways.ir/media/ab0009a24047d8f2d57c-og.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Cómo encender una fogata, con tiempo seco o después de la lluvia</title>
+      <link>https://caravanways.ir/es/tips/campfire-safety/</link>
+      <guid isPermaLink="true">https://caravanways.ir/es/tips/campfire-safety/</guid>
+      <pubDate>Sat, 12 Dec 2026 12:55:09 GMT</pubDate>
+      <dc:creator>Mehran</dc:creator>
+      <description>Cómo encender una fogata, con tiempo seco o después de la lluvia</description>
+      <enclosure url="https://caravanways.ir/media/098a77e9d05c1d22a300-og.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>De la carretera a la India: el autostop y la ruta hippie</title>
+      <link>https://caravanways.ir/es/tips/hitchhiking-hippie-trail/</link>
+      <guid isPermaLink="true">https://caravanways.ir/es/tips/hitchhiking-hippie-trail/</guid>
+      <pubDate>Sat, 12 Dec 2026 12:55:07 GMT</pubDate>
+      <dc:creator>Mehran</dc:creator>
+      <description>De la carretera a la India: el autostop y la ruta hippie</description>
+      <enclosure url="https://caravanways.ir/media/b11256aa65cb1da94a31-og.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Descarga el mapa antes de quedarte sin señal</title>
+      <link>https://caravanways.ir/es/tips/offline-maps-me/</link>
+      <guid isPermaLink="true">https://caravanways.ir/es/tips/offline-maps-me/</guid>
+      <pubDate>Sat, 12 Dec 2026 12:55:06 GMT</pubDate>
+      <dc:creator>Mehran</dc:creator>
+      <description>Descarga el mapa antes de quedarte sin señal</description>
+      <enclosure url="https://caravanways.ir/media/d5d9f07ebd3c849127d6-og.jpg" type="image/jpeg" length="0"/>
+    </item>
     <item>
       <title>De Taskent a Fergana: relato de viaje por Uzbekistán (tercera parte)</title>
       <link>https://caravanways.ir/es/p/uzbekistan-fergana/</link>
@@ -19,52 +343,7 @@
       <pubDate>Sat, 12 Dec 2026 07:20:46 GMT</pubDate>
       <dc:creator>Mehran</dc:creator>
       <description>Cambié un vuelo a Turquía por una semana en el valle de Fergana. Con Dilnoza y Golsora entré en aulas universitarias, compartí una cena de Ramadán en Rishtan y descubrí de cerca cómo se hace la seda de Margilan.</description>
-      <enclosure url="https://caravanways.ir/media/aad2570df7a8c94d0558-og.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Samarcanda, la ciudad que cambió mi ruta (relato de viaje por Uzbekistán, segunda parte)</title>
-      <link>https://caravanways.ir/es/p/uzbekistan-samarkand/</link>
-      <guid isPermaLink="true">https://caravanways.ir/es/p/uzbekistan-samarkand/</guid>
-      <pubDate>Mon, 02 Nov 2026 15:16:37 GMT</pubDate>
-      <dc:creator>Mehran</dc:creator>
-      <description>El Registán, Shah-i-Zinda, Bibi-Khanym y el observatorio de Ulugh Beg, y el encuentro con dos profesoras de la Universidad de Fergana que me hizo cancelar mi vuelo y quedarme en Uzbekistán.</description>
-      <enclosure url="https://caravanways.ir/media/4558db167447103ab699-og.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>De Panjakent a Bujará: relato de viaje por Uzbekistán (primera parte)</title>
-      <link>https://caravanways.ir/es/p/uzbekistan-panjakent-bukhara/</link>
-      <guid isPermaLink="true">https://caravanways.ir/es/p/uzbekistan-panjakent-bukhara/</guid>
-      <pubDate>Mon, 02 Nov 2026 11:20:23 GMT</pubDate>
-      <dc:creator>Mehran</dc:creator>
-      <description>Un mochilero cruza por tierra desde Panjakent, en Tayikistán, hasta Uzbekistán: una breve noche en Samarcanda, el mausoleo de los samánidas, la plaza Po-i-Kalyan, las madrasas de azulejos de Bujará y las huellas de Rudaki y de los poetas persas de esta tierra.</description>
-      <enclosure url="https://caravanways.ir/media/c25420db056b024f72c6-og.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Tayikistán: Nowruz en la antigua casa de Irán</title>
-      <link>https://caravanways.ir/es/p/tajikistan-dushanbe-panjakent-nowruz/</link>
-      <guid isPermaLink="true">https://caravanways.ir/es/p/tajikistan-dushanbe-panjakent-nowruz/</guid>
-      <pubDate>Sun, 01 Nov 2026 14:46:38 GMT</pubDate>
-      <dc:creator>Mehran</dc:creator>
-      <description>Nowruz de 2024 en Tayikistán, con mochila y taxi privado: Dusambé llena de poesía persa, el lago nevado de Iskanderkul, samanu y la fiesta de Nowruz en Panjakent invitados por el alcalde, y el viaje que me hizo sentir orgulloso de ser iraní por primera vez.</description>
-      <enclosure url="https://caravanways.ir/media/e22720831c2a4523ffd6-og.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Irán, Teherán: el Jardín Botánico Nacional de Irán</title>
-      <link>https://caravanways.ir/es/p/iran-tehran-botanical-garden/</link>
-      <guid isPermaLink="true">https://caravanways.ir/es/p/iran-tehran-botanical-garden/</guid>
-      <pubDate>Sat, 31 Oct 2026 07:55:12 GMT</pubDate>
-      <dc:creator>Mehran</dc:creator>
-      <description>Una mañana de otoño en el jardín botánico más grande de Irán, junto a la autopista Teherán–Karaj: cipreses de color cobre, túneles amarillos de fresnos, árboles espinosos junto al lago y todo lo que necesitas saber antes de ir.</description>
-      <enclosure url="https://caravanways.ir/media/30c852b7ce846ea9a80a-og.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>El viaje que nunca planeé: de Biskek al Issyk-Kul</title>
-      <link>https://caravanways.ir/es/p/kyrgyzstan-bishkek-issyk-kul/</link>
-      <guid isPermaLink="true">https://caravanways.ir/es/p/kyrgyzstan-bishkek-issyk-kul/</guid>
-      <pubDate>Fri, 30 Oct 2026 17:05:46 GMT</pubDate>
-      <dc:creator>Mehran</dc:creator>
-      <description>Un mochilero que iba a volver a Irán por Líbano y Siria acabó en Kirguistán: pasajeros que leían libros, la hospitalidad de Biskek, yurtas nómadas, las rocas rojas de Jeti-Oguz y un lago que nunca se congela.</description>
-      <enclosure url="https://caravanways.ir/media/7d5368a2a470e31a23fa-og.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://caravanways.ir/media/ab9d93685c11cc6ccdc5-og.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Kurdistán iraquí: un viaje entre recuerdos de guerra, amistad y hospitalidad</title>
@@ -73,7 +352,25 @@
       <pubDate>Sat, 12 Dec 2026 07:20:30 GMT</pubDate>
       <dc:creator>Mehran</dc:creator>
       <description>Del reencuentro con un amigo francés a los desfiladeros de Rawanduz, las noches de Akre, el santuario de Lalish y la memoria de la guerra en Suleimaniya.</description>
-      <enclosure url="https://caravanways.ir/media/bce5ab3f55bfc41aca8f-og.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://caravanways.ir/media/1d211c9a7919d9e1ed0c-og.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Samarcanda, la ciudad que cambió mi ruta (relato de viaje por Uzbekistán, segunda parte)</title>
+      <link>https://caravanways.ir/es/p/uzbekistan-samarkand/</link>
+      <guid isPermaLink="true">https://caravanways.ir/es/p/uzbekistan-samarkand/</guid>
+      <pubDate>Mon, 02 Nov 2026 15:16:37 GMT</pubDate>
+      <dc:creator>Mehran</dc:creator>
+      <description>El Registán, Shah-i-Zinda, Bibi-Khanym y el observatorio de Ulugh Beg, y el encuentro con dos profesoras de la Universidad de Fergana que me hizo cancelar mi vuelo y quedarme en Uzbekistán.</description>
+      <enclosure url="https://caravanways.ir/media/45b906d383d357187a54-og.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>De Panjakent a Bujará: relato de viaje por Uzbekistán (primera parte)</title>
+      <link>https://caravanways.ir/es/p/uzbekistan-panjakent-bukhara/</link>
+      <guid isPermaLink="true">https://caravanways.ir/es/p/uzbekistan-panjakent-bukhara/</guid>
+      <pubDate>Mon, 02 Nov 2026 11:20:23 GMT</pubDate>
+      <dc:creator>Mehran</dc:creator>
+      <description>Un mochilero cruza por tierra desde Panjakent, en Tayikistán, hasta Uzbekistán: una breve noche en Samarcanda, el mausoleo de los samánidas, la plaza Po-i-Kalyan, las madrasas de azulejos de Bujará y las huellas de Rudaki y de los poetas persas de esta tierra.</description>
+      <enclosure url="https://caravanways.ir/media/9daaa3175799bfdf133d-og.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Mi viaje al corazón de Uzbekistán: Bujará y Samarcanda</title>
@@ -82,7 +379,34 @@
       <pubDate>Mon, 02 Nov 2026 08:41:10 GMT</pubDate>
       <dc:creator>Dilnoza</dc:creator>
       <description>El viaje de primavera de Dilnoza por Bujará y Samarcanda durante el Ramadán: las antiguas calles de Bujará, la tumba de 18 metros del profeta Daniel, los azulejos turquesa de Shah-i-Zinda y el Registán, un iftar sencillo en el camino y una nueva amistad entre Uzbekistán e Irán.</description>
-      <enclosure url="https://caravanways.ir/media/e89f15d1a51ae892bee0-og.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://caravanways.ir/media/4e4f5c23edc06bfbb3ee-og.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Tayikistán: Nowruz en la antigua casa de Irán</title>
+      <link>https://caravanways.ir/es/p/tajikistan-dushanbe-panjakent-nowruz/</link>
+      <guid isPermaLink="true">https://caravanways.ir/es/p/tajikistan-dushanbe-panjakent-nowruz/</guid>
+      <pubDate>Sun, 01 Nov 2026 14:46:38 GMT</pubDate>
+      <dc:creator>Mehran</dc:creator>
+      <description>Nowruz de 2024 en Tayikistán, con mochila y taxi privado: Dusambé llena de poesía persa, el lago nevado de Iskanderkul, samanu y la fiesta de Nowruz en Panjakent invitados por el alcalde, y el viaje que me hizo sentir orgulloso de ser iraní por primera vez.</description>
+      <enclosure url="https://caravanways.ir/media/14b5d55c3ac03a117edf-og.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Irán, Teherán: el Jardín Botánico Nacional de Irán</title>
+      <link>https://caravanways.ir/es/p/iran-tehran-botanical-garden/</link>
+      <guid isPermaLink="true">https://caravanways.ir/es/p/iran-tehran-botanical-garden/</guid>
+      <pubDate>Sat, 31 Oct 2026 07:55:12 GMT</pubDate>
+      <dc:creator>Mehran</dc:creator>
+      <description>Una mañana de otoño en el jardín botánico más grande de Irán, junto a la autopista Teherán–Karaj: cipreses de color cobre, túneles amarillos de fresnos, árboles espinosos junto al lago y todo lo que necesitas saber antes de ir.</description>
+      <enclosure url="https://caravanways.ir/media/1530dfcaed5ae7cd3ebc-og.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>El viaje que nunca planeé: de Biskek al Issyk-Kul</title>
+      <link>https://caravanways.ir/es/p/kyrgyzstan-bishkek-issyk-kul/</link>
+      <guid isPermaLink="true">https://caravanways.ir/es/p/kyrgyzstan-bishkek-issyk-kul/</guid>
+      <pubDate>Fri, 30 Oct 2026 17:05:46 GMT</pubDate>
+      <dc:creator>Mehran</dc:creator>
+      <description>Un mochilero que iba a volver a Irán por Líbano y Siria acabó en Kirguistán: pasajeros que leían libros, la hospitalidad de Biskek, yurtas nómadas, las rocas rojas de Jeti-Oguz y un lago que nunca se congela.</description>
+      <enclosure url="https://caravanways.ir/media/3cd8cacef04929282600-og.jpg" type="image/jpeg" length="0"/>
     </item>
   </channel>
 </rss>
