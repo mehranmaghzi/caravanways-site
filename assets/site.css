@@ -172,7 +172,7 @@ summary.pill::-webkit-details-marker { display: none; }
 .map-panel { position: relative; display: flex; flex-direction: column; padding: 18px 18px 16px; overflow: hidden; }
 .map-panel .panel-head { margin-bottom: 4px; z-index: 2; position: relative; }
 .map-panel .panel-head h1, .map-panel .panel-head h2 { font-size: 1.55rem; font-weight: 800; }
-.map-wrap { position: relative; flex: 1; min-height: 300px; display: flex; align-items: center; border-radius: 16px; overflow: hidden; touch-action: pan-y; }
+.map-wrap { position: relative; flex: 1; min-height: 300px; display: flex; align-items: center; border-radius: 16px; overflow: hidden; touch-action: none; }
 .map-box { position: relative; width: 100%; transition: transform .25s ease; transform-origin: 50% 50%; }
 .map-wrap .map { width: 100%; height: auto; display: block; }
 .map-wrap.sub .map-box { max-width: 760px; margin: 0 auto; }
@@ -563,6 +563,13 @@ input:focus, select:focus, textarea:focus { outline: 2px solid var(--gold); outl
 [aria-invalid='true'] { border-color: #ffadad; }
 .filter-count { color: var(--muted); font-size: .8rem; }
 .region-index { display: none; }
+@media (min-width: 1081px) {
+  .home-grid:not(.country-grid) { grid-template-areas:
+    'map map map map map map map map tips tips tips tips'
+    'map map map map map map map map join join join join'
+    'map map map map map map map map ask ask ask ask'
+    'latest latest latest latest latest latest latest trav trav trav trav trav'; }
+}
 .ask-fab[hidden] { display: none; }
 .ask-fab.obstructed { visibility: hidden; pointer-events: none; }
 .foot-links a, .map-touch a { min-height: 44px; display: inline-flex; align-items: center; }

@@ -6,12 +6,30 @@
     <atom:link rel="self" type="application/rss+xml" href="https://caravanways.ir/feed-tr.xml"/>
     <description>Ülke ülke gezi hikâyeleri</description>
     <language>tr</language>
-    <lastBuildDate>Sun, 27 Dec 2026 11:31:38 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 11:43:42 GMT</lastBuildDate>
     <image>
       <url>https://caravanways.ir/assets/og.png?v=03d14cfccd</url>
       <title>Caravan Ways</title>
       <link>https://caravanways.ir/tr/</link>
     </image>
+    <item>
+      <title>Gülistan Sarayı&apos;nın aynaları ile çarşının kemerleri arasında</title>
+      <link>https://caravanways.ir/tr/p/iran-tehran-golestan-bazaar-2023/</link>
+      <guid isPermaLink="true">https://caravanways.ir/tr/p/iran-tehran-golestan-bazaar-2023/</guid>
+      <pubDate>Sun, 27 Dec 2026 11:32:17 GMT</pubDate>
+      <dc:creator>Mehran</dc:creator>
+      <description>2023 yılında iki Tahran gezisi</description>
+      <enclosure url="https://caravanways.ir/media/927f34da7379a07a161b-og.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>İsfahan&apos;da Nevruz: köprüler, Vank ve Nakş-ı Cihan</title>
+      <link>https://caravanways.ir/tr/p/iran-isfahan-nowruz-2023/</link>
+      <guid isPermaLink="true">https://caravanways.ir/tr/p/iran-isfahan-nowruz-2023/</guid>
+      <pubDate>Sun, 27 Dec 2026 11:31:54 GMT</pubDate>
+      <dc:creator>Mehran</dc:creator>
+      <description>2023 Nevruzu, İsfahan</description>
+      <enclosure url="https://caravanways.ir/media/b5da453be053db37bcb7-og.jpg" type="image/jpeg" length="0"/>
+    </item>
     <item>
       <title>Sonbaharda İsfahan: beryuni ve Çaharbağ&apos;da yürüyüş</title>
       <link>https://caravanways.ir/tr/p/iran-isfahan-autumn-2023/</link>

@@ -649,22 +649,60 @@ document.querySelectorAll('.story .prose img + p, .story .prose video + p').forE
       });
     });
     // کشیدن نقشهٔ بزرگ‌شده؛ کلیک بعد از کشیدن حساب نمی‌شود
-    var drag = null, moved = false;
+    var drag = null, moved = false, pointers = new Map(), pinch = null, suppressUntil = 0;
+    function pair() { return Array.from(pointers.values()).slice(0, 2); }
+    function distance(points) { return Math.hypot(points[1].x - points[0].x, points[1].y - points[0].y); }
+    function center(points) { return { x: (points[0].x + points[1].x) / 2, y: (points[0].y + points[1].y) / 2 }; }
     wrap.addEventListener('pointerdown', function (e) {
-      if (s === 1) return;
+      if (e.target.closest('.map-touch')) return;
+      pointers.set(e.pointerId, { x: e.clientX, y: e.clientY });
+      if (pointers.size === 2) {
+        var points = pair();
+        var r = wrap.getBoundingClientRect();
+        pinch = { distance: distance(points), center: center(points), s: s, x: x, y: y, origin: { x: r.left + r.width / 2, y: r.top + r.height / 2 } };
+        drag = null; moved = true;
+        suppressUntil = Date.now() + 700;
+        box.style.transition = 'none';
+        return;
+      }
       drag = { px: e.clientX, py: e.clientY, x: x, y: y }; moved = false;
     });
     window.addEventListener('pointermove', function (e) {
+      if (!pointers.has(e.pointerId)) return;
+      pointers.set(e.pointerId, { x: e.clientX, y: e.clientY });
+      if (pinch && pointers.size >= 2) {
+        var points = pair(), c = center(points);
+        s = Math.max(1, Math.min(MAX, pinch.s * distance(points) / Math.max(1, pinch.distance)));
+        var ratio = s / pinch.s;
+        x = c.x - pinch.origin.x - (pinch.center.x - pinch.origin.x - pinch.x) * ratio;
+        y = c.y - pinch.origin.y - (pinch.center.y - pinch.origin.y - pinch.y) * ratio;
+        moved = true; suppressUntil = Date.now() + 700;
+        apply();
+        return;
+      }
       if (!drag) return;
       var dx = e.clientX - drag.px, dy = e.clientY - drag.py;
       if (Math.abs(dx) + Math.abs(dy) > 6) moved = true;
       if (!moved) return;
+      suppressUntil = Date.now() + 700;
       box.style.transition = 'none';
       x = drag.x + dx; y = drag.y + dy; apply();
     });
-    window.addEventListener('pointerup', function () { if (drag) { box.style.transition = ''; drag = null; } });
+    function release(e) {
+      if (!pointers.has(e.pointerId)) return;
+      pointers.delete(e.pointerId);
+      if (pinch) { suppressUntil = Date.now() + 700; pinch = null; }
+      if (pointers.size === 1 && s > 1) {
+        var p = pair()[0]; drag = { px: p.x, py: p.y, x: x, y: y };
+      } else drag = null;
+      if (!pointers.size) box.style.transition = '';
+    }
+    window.addEventListener('pointerup', release);
+    window.addEventListener('pointercancel', release);
+    window.addEventListener('blur', function () { pointers.clear(); drag = null; pinch = null; box.style.transition = ''; });
     wrap.addEventListener('click', function (e) {
-      if (moved) { e.preventDefault(); e.stopPropagation(); moved = false; return; }
+      if (e.detail !== 0 && (moved || Date.now() < suppressUntil)) { e.preventDefault(); e.stopPropagation(); moved = false; return; }
+      if (e.detail === 0) return;
       if (!touchOnly || !touch) return;
       // روی گوشی: لمس اول نام را نشان می‌دهد، لمس دوم یا پیوند زیر نقشه باز می‌کند
       var a = e.target.closest && e.target.closest('svg a');

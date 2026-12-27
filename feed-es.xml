@@ -6,12 +6,39 @@
     <atom:link rel="self" type="application/rss+xml" href="https://caravanways.ir/feed-es.xml"/>
     <description>Relatos de viaje, país por país</description>
     <language>es</language>
-    <lastBuildDate>Sun, 27 Dec 2026 11:31:32 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 11:43:38 GMT</lastBuildDate>
     <image>
       <url>https://caravanways.ir/assets/og.png?v=03d14cfccd</url>
       <title>Caravan Ways</title>
       <link>https://caravanways.ir/es/</link>
     </image>
+    <item>
+      <title>Entre los espejos del palacio de Golestán y los arcos del bazar</title>
+      <link>https://caravanways.ir/es/p/iran-tehran-golestan-bazaar-2023/</link>
+      <guid isPermaLink="true">https://caravanways.ir/es/p/iran-tehran-golestan-bazaar-2023/</guid>
+      <pubDate>Sun, 27 Dec 2026 11:32:17 GMT</pubDate>
+      <dc:creator>Mehran</dc:creator>
+      <description>Dos salidas por Teherán en 2023</description>
+      <enclosure url="https://caravanways.ir/media/927f34da7379a07a161b-og.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Nowruz en Isfahán: puentes, Vank y Naqsh-e Jahan</title>
+      <link>https://caravanways.ir/es/p/iran-isfahan-nowruz-2023/</link>
+      <guid isPermaLink="true">https://caravanways.ir/es/p/iran-isfahan-nowruz-2023/</guid>
+      <pubDate>Sun, 27 Dec 2026 11:31:54 GMT</pubDate>
+      <dc:creator>Mehran</dc:creator>
+      <description>Nowruz 2023, Isfahán</description>
+      <enclosure url="https://caravanways.ir/media/b5da453be053db37bcb7-og.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Isfahán en otoño: beryouni y un paseo por Chaharbagh</title>
+      <link>https://caravanways.ir/es/p/iran-isfahan-autumn-2023/</link>
+      <guid isPermaLink="true">https://caravanways.ir/es/p/iran-isfahan-autumn-2023/</guid>
+      <pubDate>Sun, 27 Dec 2026 11:31:37 GMT</pubDate>
+      <dc:creator>Mehran</dc:creator>
+      <description>Noviembre de 2023, Isfahán</description>
+      <enclosure url="https://caravanways.ir/media/e51a9c85622ccbff9035-og.jpg" type="image/jpeg" length="0"/>
+    </item>
     <item>
       <title>Del atardecer en Rishehr a la montaña de sal de Jashak y las gargantas de Kangan</title>
       <link>https://caravanways.ir/es/p/iran-bushehr-rishehr-jashak-kangan/</link>
